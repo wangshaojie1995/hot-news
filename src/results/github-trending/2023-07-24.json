@@ -1,0 +1,4234 @@
+{
+  "default": [
+    {
+      "author": "PromtEngineer",
+      "repo": "localGPT",
+      "description": "Chat with your documents on your local device using GPT models. No data leaves your device and 100% private.",
+      "language": "Python",
+      "url": "https://github.com/PromtEngineer/localGPT",
+      "stars": "10,602",
+      "forked": "1,032",
+      "builtBy": [
+        {
+          "name": "@PromtEngineer",
+          "avatar": "https://avatars.githubusercontent.com/u/134474669?s=40&v=4"
+        },
+        {
+          "name": "@LeafmanZ",
+          "avatar": "https://avatars.githubusercontent.com/u/9726781?s=40&v=4"
+        },
+        {
+          "name": "@teleprint-me",
+          "avatar": "https://avatars.githubusercontent.com/u/77757836?s=40&v=4"
+        },
+        {
+          "name": "@Allaye",
+          "avatar": "https://avatars.githubusercontent.com/u/17365218?s=40&v=4"
+        },
+        {
+          "name": "@AhmedHathout",
+          "avatar": "https://avatars.githubusercontent.com/u/25286493?s=40&v=4"
+        }
+      ],
+      "starsToday": "182"
+    },
+    {
+      "author": "SebLague",
+      "repo": "Chess-Challenge",
+      "description": "https://youtu.be/iScy18pVR58",
+      "language": "C#",
+      "url": "https://github.com/SebLague/Chess-Challenge",
+      "stars": "1,304",
+      "forked": "693",
+      "builtBy": [
+        {
+          "name": "@SebLague",
+          "avatar": "https://avatars.githubusercontent.com/u/4266663?s=40&v=4"
+        },
+        {
+          "name": "@gamma-delta",
+          "avatar": "https://avatars.githubusercontent.com/u/29877714?s=40&v=4"
+        }
+      ],
+      "starsToday": "693"
+    },
+    {
+      "author": "LinkSoul-AI",
+      "repo": "Chinese-Llama-2-7b",
+      "description": "开源社区第一个能下载、能运行的中文 LLaMA2 模型！",
+      "language": "Python",
+      "url": "https://github.com/LinkSoul-AI/Chinese-Llama-2-7b",
+      "stars": "271",
+      "forked": "25",
+      "builtBy": [
+        {
+          "name": "@soulteary",
+          "avatar": "https://avatars.githubusercontent.com/u/1500781?s=40&v=4"
+        },
+        {
+          "name": "@shiyemin",
+          "avatar": "https://avatars.githubusercontent.com/u/1501158?s=40&v=4"
+        },
+        {
+          "name": "@TabbbSY",
+          "avatar": "https://avatars.githubusercontent.com/u/140036442?s=40&v=4"
+        },
+        {
+          "name": "@s1w3",
+          "avatar": "https://avatars.githubusercontent.com/u/140045858?s=40&v=4"
+        }
+      ],
+      "starsToday": "72"
+    },
+    {
+      "author": "microsoft",
+      "repo": "TypeChat",
+      "description": "TypeChat is a library that makes it easy to build natural language interfaces using types.",
+      "language": "TypeScript",
+      "url": "https://github.com/microsoft/TypeChat",
+      "stars": "2,593",
+      "forked": "65",
+      "builtBy": [
+        {
+          "name": "@steveluc",
+          "avatar": "https://avatars.githubusercontent.com/u/4419011?s=40&v=4"
+        },
+        {
+          "name": "@umeshma",
+          "avatar": "https://avatars.githubusercontent.com/u/1616265?s=40&v=4"
+        },
+        {
+          "name": "@DanielRosenwasser",
+          "avatar": "https://avatars.githubusercontent.com/u/972891?s=40&v=4"
+        },
+        {
+          "name": "@ahejlsberg",
+          "avatar": "https://avatars.githubusercontent.com/u/4226954?s=40&v=4"
+        },
+        {
+          "name": "@pierceboggan",
+          "avatar": "https://avatars.githubusercontent.com/u/1091304?s=40&v=4"
+        }
+      ],
+      "starsToday": "533"
+    },
+    {
+      "author": "NativePHP",
+      "repo": "laravel",
+      "description": "Laravel wrapper for the NativePHP framework",
+      "language": "PHP",
+      "url": "https://github.com/NativePHP/laravel",
+      "stars": "1,601",
+      "forked": "60",
+      "builtBy": [
+        {
+          "name": "@mpociot",
+          "avatar": "https://avatars.githubusercontent.com/u/804684?s=40&v=4"
+        },
+        {
+          "name": "@milwad-dev",
+          "avatar": "https://avatars.githubusercontent.com/u/98118400?s=40&v=4"
+        },
+        {
+          "name": "@simonhamp",
+          "avatar": "https://avatars.githubusercontent.com/u/31628?s=40&v=4"
+        },
+        {
+          "name": "@Mombuyish",
+          "avatar": "https://avatars.githubusercontent.com/u/8007787?s=40&v=4"
+        },
+        {
+          "name": "@bensherred",
+          "avatar": "https://avatars.githubusercontent.com/u/22666637?s=40&v=4"
+        }
+      ],
+      "starsToday": "229"
+    },
+    {
+      "author": "RupertBenWiser",
+      "repo": "Web-Environment-Integrity",
+      "description": "",
+      "language": "",
+      "url": "https://github.com/RupertBenWiser/Web-Environment-Integrity",
+      "stars": "255",
+      "forked": "64",
+      "builtBy": [
+        {
+          "name": "@github-actions",
+          "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+        },
+        {
+          "name": "@yoavweiss",
+          "avatar": "https://avatars.githubusercontent.com/u/786187?s=40&v=4"
+        },
+        {
+          "name": "@bakkot",
+          "avatar": "https://avatars.githubusercontent.com/u/1653598?s=40&v=4"
+        }
+      ],
+      "starsToday": "74"
+    },
+    {
+      "author": "jmorganca",
+      "repo": "ollama",
+      "description": "Get up and running with large language models locally",
+      "language": "C",
+      "url": "https://github.com/jmorganca/ollama",
+      "stars": "2,786",
+      "forked": "154",
+      "builtBy": [
+        {
+          "name": "@jmorganca",
+          "avatar": "https://avatars.githubusercontent.com/u/251292?s=40&v=4"
+        },
+        {
+          "name": "@mxyng",
+          "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&v=4"
+        },
+        {
+          "name": "@BruceMacD",
+          "avatar": "https://avatars.githubusercontent.com/u/5853428?s=40&v=4"
+        },
+        {
+          "name": "@hoyyeva",
+          "avatar": "https://avatars.githubusercontent.com/u/63033505?s=40&v=4"
+        },
+        {
+          "name": "@mchiang0610",
+          "avatar": "https://avatars.githubusercontent.com/u/3325447?s=40&v=4"
+        }
+      ],
+      "starsToday": "472"
+    },
+    {
+      "author": "makeplane",
+      "repo": "plane",
+      "description": "🔥 🔥 🔥 Open Source JIRA, Linear and Height Alternative. Plane helps you track your issues, epics, and product roadmaps in the simplest way possible.",
+      "language": "TypeScript",
+      "url": "https://github.com/makeplane/plane",
+      "stars": "12,286",
+      "forked": "452",
+      "builtBy": [
+        {
+          "name": "@pablohashescobar",
+          "avatar": "https://avatars.githubusercontent.com/u/118773738?s=40&v=4"
+        },
+        {
+          "name": "@aaryan610",
+          "avatar": "https://avatars.githubusercontent.com/u/65252264?s=40&v=4"
+        },
+        {
+          "name": "@anmolsinghbhatia",
+          "avatar": "https://avatars.githubusercontent.com/u/121005188?s=40&v=4"
+        },
+        {
+          "name": "@dakshesh14",
+          "avatar": "https://avatars.githubusercontent.com/u/65905942?s=40&v=4"
+        },
+        {
+          "name": "@vamsi",
+          "avatar": "https://avatars.githubusercontent.com/u/6312587?s=40&v=4"
+        }
+      ],
+      "starsToday": "417"
+    },
+    {
+      "author": "omerbt",
+      "repo": "TokenFlow",
+      "description": "Official Pytorch Implementation for \"TokenFlow: Consistent Diffusion Features for Consistent Video Editing\" presenting \"TokenFlow\"",
+      "language": "",
+      "url": "https://github.com/omerbt/TokenFlow",
+      "stars": "243",
+      "forked": "8",
+      "builtBy": [
+        {
+          "name": "@omerbt",
+          "avatar": "https://avatars.githubusercontent.com/u/52277000?s=40&v=4"
+        }
+      ],
+      "starsToday": "67"
+    },
+    {
+      "author": "andreabergia",
+      "repo": "rjvm",
+      "description": "A tiny JVM written in Rust. Learning project",
+      "language": "Rust",
+      "url": "https://github.com/andreabergia/rjvm",
+      "stars": "766",
+      "forked": "39",
+      "builtBy": [
+        {
+          "name": "@andreabergia",
+          "avatar": "https://avatars.githubusercontent.com/u/775653?s=40&v=4"
+        },
+        {
+          "name": "@jayvdb",
+          "avatar": "https://avatars.githubusercontent.com/u/15092?s=40&v=4"
+        }
+      ],
+      "starsToday": "142"
+    },
+    {
+      "author": "ryanmcdermott",
+      "repo": "clean-code-javascript",
+      "description": "🛁 Clean Code concepts adapted for JavaScript",
+      "language": "JavaScript",
+      "url": "https://github.com/ryanmcdermott/clean-code-javascript",
+      "stars": "83,966",
+      "forked": "11,404",
+      "builtBy": [
+        {
+          "name": "@ryanmcdermott",
+          "avatar": "https://avatars.githubusercontent.com/u/5114666?s=40&v=4"
+        },
+        {
+          "name": "@vsemozhetbyt",
+          "avatar": "https://avatars.githubusercontent.com/u/10393198?s=40&v=4"
+        },
+        {
+          "name": "@frappacchio",
+          "avatar": "https://avatars.githubusercontent.com/u/4427246?s=40&v=4"
+        },
+        {
+          "name": "@b0yfriend",
+          "avatar": "https://avatars.githubusercontent.com/u/7927517?s=40&v=4"
+        },
+        {
+          "name": "@DavidVujic",
+          "avatar": "https://avatars.githubusercontent.com/u/301286?s=40&v=4"
+        }
+      ],
+      "starsToday": "137"
+    },
+    {
+      "author": "twentyhq",
+      "repo": "twenty",
+      "description": "Building a modern alternative to Salesforce. 🌟 You can star to support our work!",
+      "language": "TypeScript",
+      "url": "https://github.com/twentyhq/twenty",
+      "stars": "2,307",
+      "forked": "89",
+      "builtBy": [
+        {
+          "name": "@charlesBochet",
+          "avatar": "https://avatars.githubusercontent.com/u/12035771?s=40&v=4"
+        },
+        {
+          "name": "@Samox",
+          "avatar": "https://avatars.githubusercontent.com/u/6906559?s=40&v=4"
+        },
+        {
+          "name": "@FelixMalfait",
+          "avatar": "https://avatars.githubusercontent.com/u/6399865?s=40&v=4"
+        },
+        {
+          "name": "@lucasbordeau",
+          "avatar": "https://avatars.githubusercontent.com/u/26528466?s=40&v=4"
+        },
+        {
+          "name": "@emilienchvt",
+          "avatar": "https://avatars.githubusercontent.com/u/18351439?s=40&v=4"
+        }
+      ],
+      "starsToday": "419"
+    },
+    {
+      "author": "DjangoPeng",
+      "repo": "openai-quickstart",
+      "description": "A comprehensive guide to understanding and implementing large language models with hands-on examples using LangChain for AIGC applications.",
+      "language": "Jupyter Notebook",
+      "url": "https://github.com/DjangoPeng/openai-quickstart",
+      "stars": "125",
+      "forked": "75",
+      "builtBy": [
+        {
+          "name": "@DjangoPeng",
+          "avatar": "https://avatars.githubusercontent.com/u/16943353?s=40&v=4"
+        },
+        {
+          "name": "@FukoH",
+          "avatar": "https://avatars.githubusercontent.com/u/11989383?s=40&v=4"
+        },
+        {
+          "name": "@wr-fenglei",
+          "avatar": "https://avatars.githubusercontent.com/u/17917969?s=40&v=4"
+        },
+        {
+          "name": "@gg-daddy",
+          "avatar": "https://avatars.githubusercontent.com/u/39829023?s=40&v=4"
+        }
+      ],
+      "starsToday": "21"
+    },
+    {
+      "author": "Narasimha1997",
+      "repo": "fake-sms",
+      "description": "A simple command line tool using which you can skip phone number based SMS verification by using a temporary phone number that acts like a proxy.",
+      "language": "Go",
+      "url": "https://github.com/Narasimha1997/fake-sms",
+      "stars": "1,327",
+      "forked": "105",
+      "builtBy": [
+        {
+          "name": "@Narasimha1997",
+          "avatar": "https://avatars.githubusercontent.com/u/20423357?s=40&v=4"
+        }
+      ],
+      "starsToday": "38"
+    },
+    {
+      "author": "FuelLabs",
+      "repo": "fuels-ts",
+      "description": "Fuel Network Typescript SDK",
+      "language": "TypeScript",
+      "url": "https://github.com/FuelLabs/fuels-ts",
+      "stars": "7,112",
+      "forked": "209",
+      "builtBy": [
+        {
+          "name": "@luizstacio",
+          "avatar": "https://avatars.githubusercontent.com/u/3941923?s=40&v=4"
+        },
+        {
+          "name": "@arboleya",
+          "avatar": "https://avatars.githubusercontent.com/u/26660?s=40&v=4"
+        },
+        {
+          "name": "@AlicanC",
+          "avatar": "https://avatars.githubusercontent.com/u/412180?s=40&v=4"
+        },
+        {
+          "name": "@camsjams",
+          "avatar": "https://avatars.githubusercontent.com/u/833485?s=40&v=4"
+        },
+        {
+          "name": "@github-actions",
+          "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+        }
+      ],
+      "starsToday": "543"
+    },
+    {
+      "author": "livewire",
+      "repo": "livewire",
+      "description": "A full-stack framework for Laravel that takes the pain out of building dynamic UIs.",
+      "language": "PHP",
+      "url": "https://github.com/livewire/livewire",
+      "stars": "19,909",
+      "forked": "1,075",
+      "builtBy": [
+        {
+          "name": "@calebporzio",
+          "avatar": "https://avatars.githubusercontent.com/u/3670578?s=40&v=4"
+        },
+        {
+          "name": "@joshhanley",
+          "avatar": "https://avatars.githubusercontent.com/u/882837?s=40&v=4"
+        },
+        {
+          "name": "@allcontributors",
+          "avatar": "https://avatars.githubusercontent.com/in/23186?s=40&v=4"
+        },
+        {
+          "name": "@nuernbergerA",
+          "avatar": "https://avatars.githubusercontent.com/u/13331388?s=40&v=4"
+        },
+        {
+          "name": "@danharrin",
+          "avatar": "https://avatars.githubusercontent.com/u/41773797?s=40&v=4"
+        }
+      ],
+      "starsToday": "82"
+    },
+    {
+      "author": "Jamie-Stirling",
+      "repo": "RetNet",
+      "description": "An implementation of \"Retentive Network: A Successor to Transformer for Large Language Models\"",
+      "language": "Python",
+      "url": "https://github.com/Jamie-Stirling/RetNet",
+      "stars": "251",
+      "forked": "21",
+      "builtBy": [
+        {
+          "name": "@Jamie-Stirling",
+          "avatar": "https://avatars.githubusercontent.com/u/36764530?s=40&v=4"
+        }
+      ],
+      "starsToday": "84"
+    },
+    {
+      "author": "CorentinJ",
+      "repo": "Real-Time-Voice-Cloning",
+      "description": "Clone a voice in 5 seconds to generate arbitrary speech in real-time",
+      "language": "Python",
+      "url": "https://github.com/CorentinJ/Real-Time-Voice-Cloning",
+      "stars": "43,252",
+      "forked": "7,821",
+      "builtBy": [
+        {
+          "name": "@CorentinJ",
+          "avatar": "https://avatars.githubusercontent.com/u/12038136?s=40&v=4"
+        },
+        {
+          "name": "@alexpeattie",
+          "avatar": "https://avatars.githubusercontent.com/u/636814?s=40&v=4"
+        },
+        {
+          "name": "@matheusfillipe",
+          "avatar": "https://avatars.githubusercontent.com/u/24435787?s=40&v=4"
+        },
+        {
+          "name": "@vanpelt",
+          "avatar": "https://avatars.githubusercontent.com/u/17?s=40&v=4"
+        },
+        {
+          "name": "@rancoud",
+          "avatar": "https://avatars.githubusercontent.com/u/1884186?s=40&v=4"
+        }
+      ],
+      "starsToday": "26"
+    },
+    {
+      "author": "ggerganov",
+      "repo": "llama.cpp",
+      "description": "Port of Facebook's LLaMA model in C/C++",
+      "language": "C",
+      "url": "https://github.com/ggerganov/llama.cpp",
+      "stars": "35,927",
+      "forked": "5,026",
+      "builtBy": [
+        {
+          "name": "@ggerganov",
+          "avatar": "https://avatars.githubusercontent.com/u/1991296?s=40&v=4"
+        },
+        {
+          "name": "@slaren",
+          "avatar": "https://avatars.githubusercontent.com/u/2141330?s=40&v=4"
+        },
+        {
+          "name": "@sw",
+          "avatar": "https://avatars.githubusercontent.com/u/4478?s=40&v=4"
+        },
+        {
+          "name": "@JohannesGaessler",
+          "avatar": "https://avatars.githubusercontent.com/u/18492268?s=40&v=4"
+        },
+        {
+          "name": "@prusnak",
+          "avatar": "https://avatars.githubusercontent.com/u/42201?s=40&v=4"
+        }
+      ],
+      "starsToday": "162"
+    },
+    {
+      "author": "invoke-ai",
+      "repo": "InvokeAI",
+      "description": "InvokeAI is a leading creative engine for Stable Diffusion models, empowering professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry leading WebUI, supports terminal use through a CLI, and serves as the foundation for multiple commercial products.",
+      "language": "Jupyter Notebook",
+      "url": "https://github.com/invoke-ai/InvokeAI",
+      "stars": "16,274",
+      "forked": "1,768",
+      "builtBy": [
+        {
+          "name": "@lstein",
+          "avatar": "https://avatars.githubusercontent.com/u/111189?s=40&v=4"
+        },
+        {
+          "name": "@psychedelicious",
+          "avatar": "https://avatars.githubusercontent.com/u/4822129?s=40&v=4"
+        },
+        {
+          "name": "@blessedcoolant",
+          "avatar": "https://avatars.githubusercontent.com/u/54517381?s=40&v=4"
+        },
+        {
+          "name": "@mauwii",
+          "avatar": "https://avatars.githubusercontent.com/u/40327258?s=40&v=4"
+        },
+        {
+          "name": "@ebr",
+          "avatar": "https://avatars.githubusercontent.com/u/2433541?s=40&v=4"
+        }
+      ],
+      "starsToday": "427"
+    },
+    {
+      "author": "Uahh",
+      "repo": "ToastFish",
+      "description": "一个利用摸鱼时间背单词的软件。",
+      "language": "C#",
+      "url": "https://github.com/Uahh/ToastFish",
+      "stars": "3,455",
+      "forked": "317",
+      "builtBy": [
+        {
+          "name": "@Uahh",
+          "avatar": "https://avatars.githubusercontent.com/u/40496762?s=40&v=4"
+        },
+        {
+          "name": "@JohyC",
+          "avatar": "https://avatars.githubusercontent.com/u/38210128?s=40&v=4"
+        },
+        {
+          "name": "@gilbert0571",
+          "avatar": "https://avatars.githubusercontent.com/u/1960770?s=40&v=4"
+        },
+        {
+          "name": "@ruixingw",
+          "avatar": "https://avatars.githubusercontent.com/u/13862787?s=40&v=4"
+        },
+        {
+          "name": "@wuxinheng",
+          "avatar": "https://avatars.githubusercontent.com/u/49859025?s=40&v=4"
+        }
+      ],
+      "starsToday": "83"
+    },
+    {
+      "author": "agefanscom",
+      "repo": "website",
+      "description": "AGE animation official website URL release page（AGE动漫官网网址发布页）",
+      "language": "",
+      "url": "https://github.com/agefanscom/website",
+      "stars": "1,172",
+      "forked": "31",
+      "builtBy": [
+        {
+          "name": "@agefanscom",
+          "avatar": "https://avatars.githubusercontent.com/u/138128699?s=40&v=4"
+        }
+      ],
+      "starsToday": "174"
+    },
+    {
+      "author": "tonsky",
+      "repo": "FiraCode",
+      "description": "Free monospaced font with programming ligatures",
+      "language": "Clojure",
+      "url": "https://github.com/tonsky/FiraCode",
+      "stars": "71,328",
+      "forked": "3,012",
+      "builtBy": [
+        {
+          "name": "@tonsky",
+          "avatar": "https://avatars.githubusercontent.com/u/285292?s=40&v=4"
+        },
+        {
+          "name": "@thundernixon",
+          "avatar": "https://avatars.githubusercontent.com/u/7355414?s=40&v=4"
+        },
+        {
+          "name": "@jsoref",
+          "avatar": "https://avatars.githubusercontent.com/u/2119212?s=40&v=4"
+        },
+        {
+          "name": "@davelab6",
+          "avatar": "https://avatars.githubusercontent.com/u/261579?s=40&v=4"
+        },
+        {
+          "name": "@thaliaarchi",
+          "avatar": "https://avatars.githubusercontent.com/u/8071784?s=40&v=4"
+        }
+      ],
+      "starsToday": "66"
+    },
+    {
+      "author": "kennethleungty",
+      "repo": "Llama-2-Open-Source-LLM-CPU-Inference",
+      "description": "Running Llama 2 and other Open-Source LLMs on CPU Inference Locally for Document Q&A",
+      "language": "Python",
+      "url": "https://github.com/kennethleungty/Llama-2-Open-Source-LLM-CPU-Inference",
+      "stars": "291",
+      "forked": "38",
+      "builtBy": [
+        {
+          "name": "@kennethleungty",
+          "avatar": "https://avatars.githubusercontent.com/u/16691614?s=40&v=4"
+        },
+        {
+          "name": "@eltociear",
+          "avatar": "https://avatars.githubusercontent.com/u/22633385?s=40&v=4"
+        }
+      ],
+      "starsToday": "133"
+    },
+    {
+      "author": "NationalSecurityAgency",
+      "repo": "ghidra",
+      "description": "Ghidra is a software reverse engineering (SRE) framework",
+      "language": "Java",
+      "url": "https://github.com/NationalSecurityAgency/ghidra",
+      "stars": "41,220",
+      "forked": "5,012",
+      "builtBy": [
+        {
+          "name": "@ryanmkurtz",
+          "avatar": "https://avatars.githubusercontent.com/u/5378554?s=40&v=4"
+        },
+        {
+          "name": "@ghidra1",
+          "avatar": "https://avatars.githubusercontent.com/u/48333017?s=40&v=4"
+        },
+        {
+          "name": "@dragonmacher",
+          "avatar": "https://avatars.githubusercontent.com/u/48328597?s=40&v=4"
+        },
+        {
+          "name": "@nsadeveloper789",
+          "avatar": "https://avatars.githubusercontent.com/u/46821332?s=40&v=4"
+        },
+        {
+          "name": "@caheckman",
+          "avatar": "https://avatars.githubusercontent.com/u/48068198?s=40&v=4"
+        }
+      ],
+      "starsToday": "17"
+    }
+  ],
+  "javascript": [
+    {
+      "author": "ryanmcdermott",
+      "repo": "clean-code-javascript",
+      "description": "🛁 Clean Code concepts adapted for JavaScript",
+      "language": "JavaScript",
+      "url": "https://github.com/ryanmcdermott/clean-code-javascript",
+      "stars": "83,966",
+      "forked": "11,404",
+      "builtBy": [
+        {
+          "name": "@ryanmcdermott",
+          "avatar": "https://avatars.githubusercontent.com/u/5114666?s=40&v=4"
+        },
+        {
+          "name": "@vsemozhetbyt",
+          "avatar": "https://avatars.githubusercontent.com/u/10393198?s=40&v=4"
+        },
+        {
+          "name": "@frappacchio",
+          "avatar": "https://avatars.githubusercontent.com/u/4427246?s=40&v=4"
+        },
+        {
+          "name": "@b0yfriend",
+          "avatar": "https://avatars.githubusercontent.com/u/7927517?s=40&v=4"
+        },
+        {
+          "name": "@DavidVujic",
+          "avatar": "https://avatars.githubusercontent.com/u/301286?s=40&v=4"
+        }
+      ],
+      "starsToday": "137"
+    },
+    {
+      "author": "orkestral",
+      "repo": "venom",
+      "description": "Venom is the most complete javascript library for Whatsapp, 100% Open Source.",
+      "language": "JavaScript",
+      "url": "https://github.com/orkestral/venom",
+      "stars": "4,972",
+      "forked": "886",
+      "builtBy": [
+        {
+          "name": "@jonalan7",
+          "avatar": "https://avatars.githubusercontent.com/u/67329824?s=40&v=4"
+        },
+        {
+          "name": "@dependabot",
+          "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        },
+        {
+          "name": "@orkestral",
+          "avatar": "https://avatars.githubusercontent.com/u/66584466?s=40&v=4"
+        },
+        {
+          "name": "@joaosouz4dev",
+          "avatar": "https://avatars.githubusercontent.com/u/47183663?s=40&v=4"
+        },
+        {
+          "name": "@edgardmessias",
+          "avatar": "https://avatars.githubusercontent.com/u/1530997?s=40&v=4"
+        }
+      ],
+      "starsToday": "5"
+    },
+    {
+      "author": "bigskysoftware",
+      "repo": "htmx",
+      "description": "</> htmx - high power tools for HTML",
+      "language": "JavaScript",
+      "url": "https://github.com/bigskysoftware/htmx",
+      "stars": "16,106",
+      "forked": "579",
+      "builtBy": [
+        {
+          "name": "@1cg",
+          "avatar": "https://avatars.githubusercontent.com/u/469183?s=40&v=4"
+        },
+        {
+          "name": "@bencroker",
+          "avatar": "https://avatars.githubusercontent.com/u/57572400?s=40&v=4"
+        },
+        {
+          "name": "@benpate",
+          "avatar": "https://avatars.githubusercontent.com/u/4381040?s=40&v=4"
+        },
+        {
+          "name": "@dependabot",
+          "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        },
+        {
+          "name": "@guettli",
+          "avatar": "https://avatars.githubusercontent.com/u/414336?s=40&v=4"
+        }
+      ],
+      "starsToday": "70"
+    },
+    {
+      "author": "danny-avila",
+      "repo": "LibreChat",
+      "description": "Enhanced ChatGPT Clone: Features OpenAI, Bing, Anthropic, PaLM 2, AI model switching, message search, langchain, ChatGPT Plugins, OpenAI Functions, Multi-User System, Presets, completely open-source for self-hosting. More features in development",
+      "language": "JavaScript",
+      "url": "https://github.com/danny-avila/LibreChat",
+      "stars": "1,194",
+      "forked": "327",
+      "builtBy": [
+        {
+          "name": "@danny-avila",
+          "avatar": "https://avatars.githubusercontent.com/u/110412045?s=40&v=4"
+        },
+        {
+          "name": "@wtlyu",
+          "avatar": "https://avatars.githubusercontent.com/u/8267138?s=40&v=4"
+        },
+        {
+          "name": "@HyunggyuJang",
+          "avatar": "https://avatars.githubusercontent.com/u/27727031?s=40&v=4"
+        },
+        {
+          "name": "@danorlando",
+          "avatar": "https://avatars.githubusercontent.com/u/111239?s=40&v=4"
+        },
+        {
+          "name": "@fuegovic",
+          "avatar": "https://avatars.githubusercontent.com/u/32828263?s=40&v=4"
+        }
+      ],
+      "starsToday": "22"
+    },
+    {
+      "author": "DIYgod",
+      "repo": "RSSHub",
+      "description": "🍰 Everything is RSSible",
+      "language": "JavaScript",
+      "url": "https://github.com/DIYgod/RSSHub",
+      "stars": "25,313",
+      "forked": "5,617",
+      "builtBy": [
+        {
+          "name": "@DIYgod",
+          "avatar": "https://avatars.githubusercontent.com/u/8266075?s=40&v=4"
+        },
+        {
+          "name": "@dependabot-preview",
+          "avatar": "https://avatars.githubusercontent.com/in/2141?s=40&v=4"
+        },
+        {
+          "name": "@github-actions",
+          "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+        },
+        {
+          "name": "@TonyRL",
+          "avatar": "https://avatars.githubusercontent.com/u/11386903?s=40&v=4"
+        },
+        {
+          "name": "@nczitzk",
+          "avatar": "https://avatars.githubusercontent.com/u/42264778?s=40&v=4"
+        }
+      ],
+      "starsToday": "9"
+    },
+    {
+      "author": "zizifn",
+      "repo": "edgetunnel",
+      "description": "Running V2ray inside edge/serverless runtime",
+      "language": "JavaScript",
+      "url": "https://github.com/zizifn/edgetunnel",
+      "stars": "1,933",
+      "forked": "12,060",
+      "builtBy": [
+        {
+          "name": "@zizifn",
+          "avatar": "https://avatars.githubusercontent.com/u/1803942?s=40&v=4"
+        },
+        {
+          "name": "@Emo-Damage",
+          "avatar": "https://avatars.githubusercontent.com/u/75520940?s=40&v=4"
+        },
+        {
+          "name": "@github-actions",
+          "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+        },
+        {
+          "name": "@github-neo",
+          "avatar": "https://avatars.githubusercontent.com/u/78028446?s=40&v=4"
+        },
+        {
+          "name": "@etfans",
+          "avatar": "https://avatars.githubusercontent.com/u/124616173?s=40&v=4"
+        }
+      ],
+      "starsToday": "67"
+    },
+    {
+      "author": "adrianhajdin",
+      "repo": "project_next_13_ai_prompt_sharing",
+      "description": "Next.js recently became the official React framework as outlined in React docs. In this course, you'll learn the most important Next.js concepts and how they fit into the React ecosystem. Finally, you'll put your skills to the test by building a modern full-stack Next 13 application.",
+      "language": "JavaScript",
+      "url": "https://github.com/adrianhajdin/project_next_13_ai_prompt_sharing",
+      "stars": "1,333",
+      "forked": "205",
+      "builtBy": [
+        {
+          "name": "@adrianhajdin",
+          "avatar": "https://avatars.githubusercontent.com/u/24898559?s=40&v=4"
+        }
+      ],
+      "starsToday": "14"
+    },
+    {
+      "author": "PlaceDE-Official",
+      "repo": "zinnsoldat",
+      "description": "Bookmarklet to inject the placeDE bot client into your browser.",
+      "language": "JavaScript",
+      "url": "https://github.com/PlaceDE-Official/zinnsoldat",
+      "stars": "48",
+      "forked": "31",
+      "builtBy": [
+        {
+          "name": "@Kronnox",
+          "avatar": "https://avatars.githubusercontent.com/u/28481491?s=40&v=4"
+        },
+        {
+          "name": "@Logxn",
+          "avatar": "https://avatars.githubusercontent.com/u/20424274?s=40&v=4"
+        },
+        {
+          "name": "@Cyklon3000",
+          "avatar": "https://avatars.githubusercontent.com/u/67823272?s=40&v=4"
+        },
+        {
+          "name": "@Mic-R",
+          "avatar": "https://avatars.githubusercontent.com/u/86645595?s=40&v=4"
+        },
+        {
+          "name": "@Bloeckchengrafik",
+          "avatar": "https://avatars.githubusercontent.com/u/37768199?s=40&v=4"
+        }
+      ],
+      "starsToday": "9"
+    },
+    {
+      "author": "twbs",
+      "repo": "bootstrap",
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "language": "JavaScript",
+      "url": "https://github.com/twbs/bootstrap",
+      "stars": "164,699",
+      "forked": "78,704",
+      "builtBy": [
+        {
+          "name": "@mdo",
+          "avatar": "https://avatars.githubusercontent.com/u/98681?s=40&v=4"
+        },
+        {
+          "name": "@cvrebert",
+          "avatar": "https://avatars.githubusercontent.com/u/419884?s=40&v=4"
+        },
+        {
+          "name": "@XhmikosR",
+          "avatar": "https://avatars.githubusercontent.com/u/349621?s=40&v=4"
+        },
+        {
+          "name": "@fat",
+          "avatar": "https://avatars.githubusercontent.com/u/169705?s=40&v=4"
+        },
+        {
+          "name": "@dependabot",
+          "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        }
+      ],
+      "starsToday": "19"
+    },
+    {
+      "author": "adrianhajdin",
+      "repo": "project_react_native_jobs",
+      "description": "",
+      "language": "JavaScript",
+      "url": "https://github.com/adrianhajdin/project_react_native_jobs",
+      "stars": "696",
+      "forked": "191",
+      "builtBy": [
+        {
+          "name": "@adrianhajdin",
+          "avatar": "https://avatars.githubusercontent.com/u/24898559?s=40&v=4"
+        }
+      ],
+      "starsToday": "7"
+    },
+    {
+      "author": "souravkl11",
+      "repo": "raganork-md",
+      "description": "Multi-functional WhatsApp bot project",
+      "language": "JavaScript",
+      "url": "https://github.com/souravkl11/raganork-md",
+      "stars": "398",
+      "forked": "4,768",
+      "builtBy": [
+        {
+          "name": "@souravkl11",
+          "avatar": "https://avatars.githubusercontent.com/u/87891508?s=40&v=4"
+        }
+      ],
+      "starsToday": "4"
+    },
+    {
+      "author": "simple-icons",
+      "repo": "simple-icons",
+      "description": "SVG icons for popular brands",
+      "language": "JavaScript",
+      "url": "https://github.com/simple-icons/simple-icons",
+      "stars": "15,971",
+      "forked": "2,255",
+      "builtBy": [
+        {
+          "name": "@PeterShaggyNoble",
+          "avatar": "https://avatars.githubusercontent.com/u/15157491?s=40&v=4"
+        },
+        {
+          "name": "@ericcornelissen",
+          "avatar": "https://avatars.githubusercontent.com/u/3742559?s=40&v=4"
+        },
+        {
+          "name": "@birjj",
+          "avatar": "https://avatars.githubusercontent.com/u/4542461?s=40&v=4"
+        },
+        {
+          "name": "@danleech",
+          "avatar": "https://avatars.githubusercontent.com/u/734706?s=40&v=4"
+        },
+        {
+          "name": "@fbernhart",
+          "avatar": "https://avatars.githubusercontent.com/u/70264417?s=40&v=4"
+        }
+      ],
+      "starsToday": "8"
+    },
+    {
+      "author": "SudhanPlayz",
+      "repo": "Discord-MusicBot",
+      "description": "An advanced discord music bot, supports Spotify, Soundcloud, YouTube with Shuffling, Volume Control and Web Dashboard with Slash Commands support!",
+      "language": "JavaScript",
+      "url": "https://github.com/SudhanPlayz/Discord-MusicBot",
+      "stars": "2,596",
+      "forked": "2,635",
+      "builtBy": [
+        {
+          "name": "@Colonel-Ltd",
+          "avatar": "https://avatars.githubusercontent.com/u/67454598?s=40&v=4"
+        },
+        {
+          "name": "@SudhanPlayz",
+          "avatar": "https://avatars.githubusercontent.com/u/55418697?s=40&v=4"
+        },
+        {
+          "name": "@DarrenOfficial",
+          "avatar": "https://avatars.githubusercontent.com/u/55406094?s=40&v=4"
+        },
+        {
+          "name": "@joeyk710",
+          "avatar": "https://avatars.githubusercontent.com/u/71621973?s=40&v=4"
+        },
+        {
+          "name": "@renovate-bot",
+          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4"
+        }
+      ],
+      "starsToday": "4"
+    },
+    {
+      "author": "bchiang7",
+      "repo": "v4",
+      "description": "Fourth iteration of my personal website built with Gatsby",
+      "language": "JavaScript",
+      "url": "https://github.com/bchiang7/v4",
+      "stars": "6,457",
+      "forked": "3,094",
+      "builtBy": [
+        {
+          "name": "@bchiang7",
+          "avatar": "https://avatars.githubusercontent.com/u/6599979?s=40&v=4"
+        },
+        {
+          "name": "@dependabot",
+          "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        },
+        {
+          "name": "@hichemfantar",
+          "avatar": "https://avatars.githubusercontent.com/u/34947993?s=40&v=4"
+        },
+        {
+          "name": "@ImgBotApp",
+          "avatar": "https://avatars.githubusercontent.com/u/31427850?s=40&v=4"
+        },
+        {
+          "name": "@salazarbrandon1257",
+          "avatar": "https://avatars.githubusercontent.com/u/25032347?s=40&v=4"
+        }
+      ],
+      "starsToday": "6"
+    },
+    {
+      "author": "hiteshchoudhary",
+      "repo": "js-hindi-youtube",
+      "description": "A code repo for javascript series at Chai aur code youtube channel",
+      "language": "JavaScript",
+      "url": "https://github.com/hiteshchoudhary/js-hindi-youtube",
+      "stars": "117",
+      "forked": "58",
+      "builtBy": [
+        {
+          "name": "@hiteshchoudhary",
+          "avatar": "https://avatars.githubusercontent.com/u/11613311?s=40&v=4"
+        }
+      ],
+      "starsToday": "4"
+    },
+    {
+      "author": "iptv-org",
+      "repo": "iptv",
+      "description": "Collection of publicly available IPTV channels from all over the world",
+      "language": "JavaScript",
+      "url": "https://github.com/iptv-org/iptv",
+      "stars": "66,099",
+      "forked": "556",
+      "builtBy": [
+        {
+          "name": "@freearhey",
+          "avatar": "https://avatars.githubusercontent.com/u/7253922?s=40&v=4"
+        },
+        {
+          "name": "@BellezaEmporium",
+          "avatar": "https://avatars.githubusercontent.com/u/30985701?s=40&v=4"
+        },
+        {
+          "name": "@iptv-bot",
+          "avatar": "https://avatars.githubusercontent.com/in/117246?s=40&v=4"
+        },
+        {
+          "name": "@Dum4G",
+          "avatar": "https://avatars.githubusercontent.com/u/5430116?s=40&v=4"
+        },
+        {
+          "name": "@UltraHDR",
+          "avatar": "https://avatars.githubusercontent.com/u/108294295?s=40&v=4"
+        }
+      ],
+      "starsToday": "33"
+    },
+    {
+      "author": "gaotianliuyun",
+      "repo": "gao",
+      "description": "tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。",
+      "language": "JavaScript",
+      "url": "https://github.com/gaotianliuyun/gao",
+      "stars": "1,057",
+      "forked": "404",
+      "builtBy": [
+        {
+          "name": "@gaotianliuyun",
+          "avatar": "https://avatars.githubusercontent.com/u/58679624?s=40&v=4"
+        },
+        {
+          "name": "@Baobei321",
+          "avatar": "https://avatars.githubusercontent.com/u/108043431?s=40&v=4"
+        }
+      ],
+      "starsToday": "9"
+    },
+    {
+      "author": "mikhama",
+      "repo": "async-race-api",
+      "description": "Api for RSS task Async Race",
+      "language": "JavaScript",
+      "url": "https://github.com/mikhama/async-race-api",
+      "stars": "29",
+      "forked": "348",
+      "builtBy": [
+        {
+          "name": "@mikhama",
+          "avatar": "https://avatars.githubusercontent.com/u/3992761?s=40&v=4"
+        }
+      ],
+      "starsToday": "0"
+    },
+    {
+      "author": "ryanhanwu",
+      "repo": "How-To-Ask-Questions-The-Smart-Way",
+      "description": "本文原文由知名 Hacker Eric S. Raymond 所撰寫，教你如何正確的提出技術問題並獲得你滿意的答案。",
+      "language": "JavaScript",
+      "url": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way",
+      "stars": "26,681",
+      "forked": "5,408",
+      "builtBy": [
+        {
+          "name": "@ryanhanwu",
+          "avatar": "https://avatars.githubusercontent.com/u/371111?s=40&v=4"
+        },
+        {
+          "name": "@allcontributors",
+          "avatar": "https://avatars.githubusercontent.com/in/23186?s=40&v=4"
+        },
+        {
+          "name": "@Ayx03",
+          "avatar": "https://avatars.githubusercontent.com/u/75155322?s=40&v=4"
+        },
+        {
+          "name": "@hms5232",
+          "avatar": "https://avatars.githubusercontent.com/u/43672033?s=40&v=4"
+        },
+        {
+          "name": "@lantianjialiang",
+          "avatar": "https://avatars.githubusercontent.com/u/4327697?s=40&v=4"
+        }
+      ],
+      "starsToday": "49"
+    },
+    {
+      "author": "brave",
+      "repo": "brave-browser",
+      "description": "Next generation Brave browser for Android, Linux, macOS, Windows.",
+      "language": "JavaScript",
+      "url": "https://github.com/brave/brave-browser",
+      "stars": "15,504",
+      "forked": "1,936",
+      "builtBy": [
+        {
+          "name": "@brave-browser-releases",
+          "avatar": "https://avatars.githubusercontent.com/u/39539223?s=40&v=4"
+        },
+        {
+          "name": "@brave-builds",
+          "avatar": "https://avatars.githubusercontent.com/u/45370463?s=40&v=4"
+        },
+        {
+          "name": "@kjozwiak",
+          "avatar": "https://avatars.githubusercontent.com/u/2602313?s=40&v=4"
+        },
+        {
+          "name": "@mihaiplesa",
+          "avatar": "https://avatars.githubusercontent.com/u/907672?s=40&v=4"
+        },
+        {
+          "name": "@bbondy",
+          "avatar": "https://avatars.githubusercontent.com/u/831718?s=40&v=4"
+        }
+      ],
+      "starsToday": "10"
+    },
+    {
+      "author": "adrianhajdin",
+      "repo": "project_hoobank",
+      "description": "Modern UI/UX website using React.js & Tailwind CSS",
+      "language": "JavaScript",
+      "url": "https://github.com/adrianhajdin/project_hoobank",
+      "stars": "1,946",
+      "forked": "706",
+      "builtBy": [
+        {
+          "name": "@adrianhajdin",
+          "avatar": "https://avatars.githubusercontent.com/u/24898559?s=40&v=4"
+        }
+      ],
+      "starsToday": "8"
+    },
+    {
+      "author": "MHSanaei",
+      "repo": "3x-ui",
+      "description": "Xray panel supporting multi-protocol multi-user expire day & traffic & ip limit (Vmess & Vless & Trojan & ShadowSocks)",
+      "language": "JavaScript",
+      "url": "https://github.com/MHSanaei/3x-ui",
+      "stars": "2,335",
+      "forked": "436",
+      "builtBy": [
+        {
+          "name": "@MHSanaei",
+          "avatar": "https://avatars.githubusercontent.com/u/33454419?s=40&v=4"
+        },
+        {
+          "name": "@hamid-gh98",
+          "avatar": "https://avatars.githubusercontent.com/u/70919649?s=40&v=4"
+        },
+        {
+          "name": "@alireza0",
+          "avatar": "https://avatars.githubusercontent.com/u/12573084?s=40&v=4"
+        },
+        {
+          "name": "@dependabot",
+          "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        },
+        {
+          "name": "@itspooya",
+          "avatar": "https://avatars.githubusercontent.com/u/5486513?s=40&v=4"
+        }
+      ],
+      "starsToday": "13"
+    },
+    {
+      "author": "Tencent",
+      "repo": "cherry-markdown",
+      "description": "✨ A Markdown Editor",
+      "language": "JavaScript",
+      "url": "https://github.com/Tencent/cherry-markdown",
+      "stars": "1,973",
+      "forked": "244",
+      "builtBy": [
+        {
+          "name": "@sunsonliu",
+          "avatar": "https://avatars.githubusercontent.com/u/998441?s=40&v=4"
+        },
+        {
+          "name": "@jiawei686",
+          "avatar": "https://avatars.githubusercontent.com/u/12953093?s=40&v=4"
+        },
+        {
+          "name": "@lyngai",
+          "avatar": "https://avatars.githubusercontent.com/u/22373754?s=40&v=4"
+        },
+        {
+          "name": "@humyfred",
+          "avatar": "https://avatars.githubusercontent.com/u/15084352?s=40&v=4"
+        },
+        {
+          "name": "@dependabot",
+          "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        }
+      ],
+      "starsToday": "35"
+    },
+    {
+      "author": "3Kmfi6HP",
+      "repo": "EDtunnel",
+      "description": "",
+      "language": "JavaScript",
+      "url": "https://github.com/3Kmfi6HP/EDtunnel",
+      "stars": "370",
+      "forked": "567",
+      "builtBy": [
+        {
+          "name": "@3Kmfi6HP",
+          "avatar": "https://avatars.githubusercontent.com/u/58669916?s=40&v=4"
+        }
+      ],
+      "starsToday": "15"
+    },
+    {
+      "author": "badges",
+      "repo": "shields",
+      "description": "Concise, consistent, and legible badges in SVG and raster format",
+      "language": "JavaScript",
+      "url": "https://github.com/badges/shields",
+      "stars": "20,506",
+      "forked": "5,427",
+      "builtBy": [
+        {
+          "name": "@repo-ranger",
+          "avatar": "https://avatars.githubusercontent.com/in/11906?s=40&v=4"
+        },
+        {
+          "name": "@dependabot-preview",
+          "avatar": "https://avatars.githubusercontent.com/in/2141?s=40&v=4"
+        },
+        {
+          "name": "@dependabot",
+          "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        },
+        {
+          "name": "@espadrine",
+          "avatar": "https://avatars.githubusercontent.com/u/100689?s=40&v=4"
+        },
+        {
+          "name": "@chris48s",
+          "avatar": "https://avatars.githubusercontent.com/u/6025893?s=40&v=4"
+        }
+      ],
+      "starsToday": "8"
+    }
+  ],
+  "python": [
+    {
+      "author": "PromtEngineer",
+      "repo": "localGPT",
+      "description": "Chat with your documents on your local device using GPT models. No data leaves your device and 100% private.",
+      "language": "Python",
+      "url": "https://github.com/PromtEngineer/localGPT",
+      "stars": "10,603",
+      "forked": "1,032",
+      "builtBy": [
+        {
+          "name": "@PromtEngineer",
+          "avatar": "https://avatars.githubusercontent.com/u/134474669?s=40&v=4"
+        },
+        {
+          "name": "@LeafmanZ",
+          "avatar": "https://avatars.githubusercontent.com/u/9726781?s=40&v=4"
+        },
+        {
+          "name": "@teleprint-me",
+          "avatar": "https://avatars.githubusercontent.com/u/77757836?s=40&v=4"
+        },
+        {
+          "name": "@Allaye",
+          "avatar": "https://avatars.githubusercontent.com/u/17365218?s=40&v=4"
+        },
+        {
+          "name": "@AhmedHathout",
+          "avatar": "https://avatars.githubusercontent.com/u/25286493?s=40&v=4"
+        }
+      ],
+      "starsToday": "182"
+    },
+    {
+      "author": "LinkSoul-AI",
+      "repo": "Chinese-Llama-2-7b",
+      "description": "开源社区第一个能下载、能运行的中文 LLaMA2 模型！",
+      "language": "Python",
+      "url": "https://github.com/LinkSoul-AI/Chinese-Llama-2-7b",
+      "stars": "271",
+      "forked": "25",
+      "builtBy": [
+        {
+          "name": "@soulteary",
+          "avatar": "https://avatars.githubusercontent.com/u/1500781?s=40&v=4"
+        },
+        {
+          "name": "@shiyemin",
+          "avatar": "https://avatars.githubusercontent.com/u/1501158?s=40&v=4"
+        },
+        {
+          "name": "@TabbbSY",
+          "avatar": "https://avatars.githubusercontent.com/u/140036442?s=40&v=4"
+        },
+        {
+          "name": "@s1w3",
+          "avatar": "https://avatars.githubusercontent.com/u/140045858?s=40&v=4"
+        }
+      ],
+      "starsToday": "72"
+    },
+    {
+      "author": "Jamie-Stirling",
+      "repo": "RetNet",
+      "description": "An implementation of \"Retentive Network: A Successor to Transformer for Large Language Models\"",
+      "language": "Python",
+      "url": "https://github.com/Jamie-Stirling/RetNet",
+      "stars": "251",
+      "forked": "21",
+      "builtBy": [
+        {
+          "name": "@Jamie-Stirling",
+          "avatar": "https://avatars.githubusercontent.com/u/36764530?s=40&v=4"
+        }
+      ],
+      "starsToday": "84"
+    },
+    {
+      "author": "CorentinJ",
+      "repo": "Real-Time-Voice-Cloning",
+      "description": "Clone a voice in 5 seconds to generate arbitrary speech in real-time",
+      "language": "Python",
+      "url": "https://github.com/CorentinJ/Real-Time-Voice-Cloning",
+      "stars": "43,252",
+      "forked": "7,821",
+      "builtBy": [
+        {
+          "name": "@CorentinJ",
+          "avatar": "https://avatars.githubusercontent.com/u/12038136?s=40&v=4"
+        },
+        {
+          "name": "@alexpeattie",
+          "avatar": "https://avatars.githubusercontent.com/u/636814?s=40&v=4"
+        },
+        {
+          "name": "@matheusfillipe",
+          "avatar": "https://avatars.githubusercontent.com/u/24435787?s=40&v=4"
+        },
+        {
+          "name": "@vanpelt",
+          "avatar": "https://avatars.githubusercontent.com/u/17?s=40&v=4"
+        },
+        {
+          "name": "@rancoud",
+          "avatar": "https://avatars.githubusercontent.com/u/1884186?s=40&v=4"
+        }
+      ],
+      "starsToday": "26"
+    },
+    {
+      "author": "kennethleungty",
+      "repo": "Llama-2-Open-Source-LLM-CPU-Inference",
+      "description": "Running Llama 2 and other Open-Source LLMs on CPU Inference Locally for Document Q&A",
+      "language": "Python",
+      "url": "https://github.com/kennethleungty/Llama-2-Open-Source-LLM-CPU-Inference",
+      "stars": "291",
+      "forked": "38",
+      "builtBy": [
+        {
+          "name": "@kennethleungty",
+          "avatar": "https://avatars.githubusercontent.com/u/16691614?s=40&v=4"
+        },
+        {
+          "name": "@eltociear",
+          "avatar": "https://avatars.githubusercontent.com/u/22633385?s=40&v=4"
+        }
+      ],
+      "starsToday": "133"
+    },
+    {
+      "author": "home-assistant",
+      "repo": "core",
+      "description": "🏡 Open source home automation that puts local control and privacy first.",
+      "language": "Python",
+      "url": "https://github.com/home-assistant/core",
+      "stars": "61,764",
+      "forked": "23,905",
+      "builtBy": [
+        {
+          "name": "@balloob",
+          "avatar": "https://avatars.githubusercontent.com/u/1444314?s=40&v=4"
+        },
+        {
+          "name": "@bdraco",
+          "avatar": "https://avatars.githubusercontent.com/u/663432?s=40&v=4"
+        },
+        {
+          "name": "@frenck",
+          "avatar": "https://avatars.githubusercontent.com/u/195327?s=40&v=4"
+        },
+        {
+          "name": "@emontnemery",
+          "avatar": "https://avatars.githubusercontent.com/u/14281572?s=40&v=4"
+        },
+        {
+          "name": "@epenet",
+          "avatar": "https://avatars.githubusercontent.com/u/6771947?s=40&v=4"
+        }
+      ],
+      "starsToday": "11"
+    },
+    {
+      "author": "rdeepak2002",
+      "repo": "reddit-place-script-2022",
+      "description": "Script to draw an image onto r/place (https://www.reddit.com/r/place/)",
+      "language": "Python",
+      "url": "https://github.com/rdeepak2002/reddit-place-script-2022",
+      "stars": "927",
+      "forked": "372",
+      "builtBy": [
+        {
+          "name": "@Randomblock1",
+          "avatar": "https://avatars.githubusercontent.com/u/19873803?s=40&v=4"
+        },
+        {
+          "name": "@rdeepak2002",
+          "avatar": "https://avatars.githubusercontent.com/u/7110480?s=40&v=4"
+        },
+        {
+          "name": "@Risewill23",
+          "avatar": "https://avatars.githubusercontent.com/u/69612616?s=40&v=4"
+        },
+        {
+          "name": "@ixi2101",
+          "avatar": "https://avatars.githubusercontent.com/u/77992676?s=40&v=4"
+        },
+        {
+          "name": "@JAKONL",
+          "avatar": "https://avatars.githubusercontent.com/u/16417680?s=40&v=4"
+        }
+      ],
+      "starsToday": "29"
+    },
+    {
+      "author": "invictus717",
+      "repo": "MetaTransformer",
+      "description": "Meta-Transformer for Unified Multimodal Learning",
+      "language": "Python",
+      "url": "https://github.com/invictus717/MetaTransformer",
+      "stars": "304",
+      "forked": "18",
+      "builtBy": [
+        {
+          "name": "@invictus717",
+          "avatar": "https://avatars.githubusercontent.com/u/74494264?s=40&v=4"
+        }
+      ],
+      "starsToday": "47"
+    },
+    {
+      "author": "imartinez",
+      "repo": "privateGPT",
+      "description": "Interact privately with your documents using the power of GPT, 100% privately, no data leaks",
+      "language": "Python",
+      "url": "https://github.com/imartinez/privateGPT",
+      "stars": "33,959",
+      "forked": "4,240",
+      "builtBy": [
+        {
+          "name": "@imartinez",
+          "avatar": "https://avatars.githubusercontent.com/u/721666?s=40&v=4"
+        },
+        {
+          "name": "@ivan-ontruck",
+          "avatar": "https://avatars.githubusercontent.com/u/26081932?s=40&v=4"
+        },
+        {
+          "name": "@alxspiker",
+          "avatar": "https://avatars.githubusercontent.com/u/7357054?s=40&v=4"
+        },
+        {
+          "name": "@R-Y-M-R",
+          "avatar": "https://avatars.githubusercontent.com/u/32427668?s=40&v=4"
+        },
+        {
+          "name": "@jiangzhuo",
+          "avatar": "https://avatars.githubusercontent.com/u/1468716?s=40&v=4"
+        }
+      ],
+      "starsToday": "99"
+    },
+    {
+      "author": "oobabooga",
+      "repo": "text-generation-webui",
+      "description": "A gradio web UI for running Large Language Models like LLaMA, llama.cpp, GPT-J, Pythia, OPT, and GALACTICA.",
+      "language": "Python",
+      "url": "https://github.com/oobabooga/text-generation-webui",
+      "stars": "18,971",
+      "forked": "2,431",
+      "builtBy": [
+        {
+          "name": "@oobabooga",
+          "avatar": "https://avatars.githubusercontent.com/u/112222186?s=40&v=4"
+        },
+        {
+          "name": "@mcmonkey4eva",
+          "avatar": "https://avatars.githubusercontent.com/u/4000772?s=40&v=4"
+        },
+        {
+          "name": "@matatonic",
+          "avatar": "https://avatars.githubusercontent.com/u/73265741?s=40&v=4"
+        },
+        {
+          "name": "@dependabot",
+          "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        },
+        {
+          "name": "@jllllll",
+          "avatar": "https://avatars.githubusercontent.com/u/3887729?s=40&v=4"
+        }
+      ],
+      "starsToday": "278"
+    },
+    {
+      "author": "3b1b",
+      "repo": "manim",
+      "description": "Animation engine for explanatory math videos",
+      "language": "Python",
+      "url": "https://github.com/3b1b/manim",
+      "stars": "52,487",
+      "forked": "5,373",
+      "builtBy": [
+        {
+          "name": "@3b1b",
+          "avatar": "https://avatars.githubusercontent.com/u/11601040?s=40&v=4"
+        },
+        {
+          "name": "@TonyCrane",
+          "avatar": "https://avatars.githubusercontent.com/u/44120331?s=40&v=4"
+        },
+        {
+          "name": "@bhbr",
+          "avatar": "https://avatars.githubusercontent.com/u/13440601?s=40&v=4"
+        },
+        {
+          "name": "@YishiMichael",
+          "avatar": "https://avatars.githubusercontent.com/u/50232075?s=40&v=4"
+        },
+        {
+          "name": "@eulertour",
+          "avatar": "https://avatars.githubusercontent.com/u/43117506?s=40&v=4"
+        }
+      ],
+      "starsToday": "18"
+    },
+    {
+      "author": "FlagAlpha",
+      "repo": "Llama2-Chinese",
+      "description": "Llama中文社区，最好的中文Llama大模型，完全开源可商用",
+      "language": "Python",
+      "url": "https://github.com/FlagAlpha/Llama2-Chinese",
+      "stars": "1,136",
+      "forked": "108",
+      "builtBy": [
+        {
+          "name": "@FlagAlpha",
+          "avatar": "https://avatars.githubusercontent.com/u/139942525?s=40&v=4"
+        },
+        {
+          "name": "@ZHangZHengEric",
+          "avatar": "https://avatars.githubusercontent.com/u/45086558?s=40&v=4"
+        },
+        {
+          "name": "@Rayrtfr",
+          "avatar": "https://avatars.githubusercontent.com/u/139932418?s=40&v=4"
+        }
+      ],
+      "starsToday": "236"
+    },
+    {
+      "author": "RayVentura",
+      "repo": "ShortGPT",
+      "description": "🚀🎬 ShortGPT - An experimental AI framework for automated short/video content creation. Enables creators to rapidly produce, manage, and deliver content using AI and automation.",
+      "language": "Python",
+      "url": "https://github.com/RayVentura/ShortGPT",
+      "stars": "2,187",
+      "forked": "200",
+      "builtBy": [
+        {
+          "name": "@RayVentura",
+          "avatar": "https://avatars.githubusercontent.com/u/121462835?s=40&v=4"
+        },
+        {
+          "name": "@eltociear",
+          "avatar": "https://avatars.githubusercontent.com/u/22633385?s=40&v=4"
+        }
+      ],
+      "starsToday": "487"
+    },
+    {
+      "author": "salesforce",
+      "repo": "DialogStudio",
+      "description": "DialogStudio: Towards Richest and Most Diverse Unified Dataset Collection and Instruction-Aware Models for Conversational AI",
+      "language": "Python",
+      "url": "https://github.com/salesforce/DialogStudio",
+      "stars": "134",
+      "forked": "14",
+      "builtBy": [
+        {
+          "name": "@jianguoz",
+          "avatar": "https://avatars.githubusercontent.com/u/16167539?s=40&v=4"
+        },
+        {
+          "name": "@qbetterk",
+          "avatar": "https://avatars.githubusercontent.com/u/27875179?s=40&v=4"
+        },
+        {
+          "name": "@JimSalesforce",
+          "avatar": "https://avatars.githubusercontent.com/u/98358381?s=40&v=4"
+        },
+        {
+          "name": "@memray",
+          "avatar": "https://avatars.githubusercontent.com/u/4197249?s=40&v=4"
+        }
+      ],
+      "starsToday": "52"
+    },
+    {
+      "author": "Lxtharia",
+      "repo": "minegrub-theme",
+      "description": "A Grub Theme in the style of Minecraft!",
+      "language": "Python",
+      "url": "https://github.com/Lxtharia/minegrub-theme",
+      "stars": "2,258",
+      "forked": "19",
+      "builtBy": [
+        {
+          "name": "@Lxtharia",
+          "avatar": "https://avatars.githubusercontent.com/u/87075045?s=40&v=4"
+        },
+        {
+          "name": "@duhby",
+          "avatar": "https://avatars.githubusercontent.com/u/59372145?s=40&v=4"
+        },
+        {
+          "name": "@nicholasz2510",
+          "avatar": "https://avatars.githubusercontent.com/u/20385225?s=40&v=4"
+        },
+        {
+          "name": "@megz15",
+          "avatar": "https://avatars.githubusercontent.com/u/56220472?s=40&v=4"
+        },
+        {
+          "name": "@Jacksaur",
+          "avatar": "https://avatars.githubusercontent.com/u/58850292?s=40&v=4"
+        }
+      ],
+      "starsToday": "333"
+    },
+    {
+      "author": "jxnl",
+      "repo": "openai_function_call",
+      "description": "Helper functions to create openai function calls w/ pydantic",
+      "language": "Python",
+      "url": "https://github.com/jxnl/openai_function_call",
+      "stars": "622",
+      "forked": "49",
+      "builtBy": [
+        {
+          "name": "@jxnl",
+          "avatar": "https://avatars.githubusercontent.com/u/4852235?s=40&v=4"
+        },
+        {
+          "name": "@DaveOkpare",
+          "avatar": "https://avatars.githubusercontent.com/u/19241431?s=40&v=4"
+        },
+        {
+          "name": "@jphme",
+          "avatar": "https://avatars.githubusercontent.com/u/2862336?s=40&v=4"
+        },
+        {
+          "name": "@cristobalcl",
+          "avatar": "https://avatars.githubusercontent.com/u/538203?s=40&v=4"
+        },
+        {
+          "name": "@fpingham",
+          "avatar": "https://avatars.githubusercontent.com/u/24279597?s=40&v=4"
+        }
+      ],
+      "starsToday": "46"
+    },
+    {
+      "author": "JayZeeDesign",
+      "repo": "researcher-gpt",
+      "description": "",
+      "language": "Python",
+      "url": "https://github.com/JayZeeDesign/researcher-gpt",
+      "stars": "149",
+      "forked": "63",
+      "builtBy": [
+        {
+          "name": "@JayZeeDesign",
+          "avatar": "https://avatars.githubusercontent.com/u/22532527?s=40&v=4"
+        }
+      ],
+      "starsToday": "85"
+    },
+    {
+      "author": "s0md3v",
+      "repo": "roop",
+      "description": "one-click deepfake (face swap)",
+      "language": "Python",
+      "url": "https://github.com/s0md3v/roop",
+      "stars": "17,373",
+      "forked": "3,181",
+      "builtBy": [
+        {
+          "name": "@s0md3v",
+          "avatar": "https://avatars.githubusercontent.com/u/26716802?s=40&v=4"
+        },
+        {
+          "name": "@henryruhs",
+          "avatar": "https://avatars.githubusercontent.com/u/1835397?s=40&v=4"
+        },
+        {
+          "name": "@K1llMan",
+          "avatar": "https://avatars.githubusercontent.com/u/13403439?s=40&v=4"
+        },
+        {
+          "name": "@Moeblack",
+          "avatar": "https://avatars.githubusercontent.com/u/28835093?s=40&v=4"
+        },
+        {
+          "name": "@TitasDas",
+          "avatar": "https://avatars.githubusercontent.com/u/14222322?s=40&v=4"
+        }
+      ],
+      "starsToday": "84"
+    },
+    {
+      "author": "unknown0096",
+      "repo": "Unknown-Sentinel",
+      "description": "Easy to use and open-source unknown stealer",
+      "language": "Python",
+      "url": "https://github.com/unknown0096/Unknown-Sentinel",
+      "stars": "21",
+      "forked": "13",
+      "builtBy": [
+        {
+          "name": "@unknown0096",
+          "avatar": "https://avatars.githubusercontent.com/u/140148850?s=40&v=4"
+        }
+      ],
+      "starsToday": "0"
+    },
+    {
+      "author": "TheAlgorithms",
+      "repo": "Python",
+      "description": "All Algorithms implemented in Python",
+      "language": "Python",
+      "url": "https://github.com/TheAlgorithms/Python",
+      "stars": "161,216",
+      "forked": "40,822",
+      "builtBy": [
+        {
+          "name": "@cclauss",
+          "avatar": "https://avatars.githubusercontent.com/u/3709715?s=40&v=4"
+        },
+        {
+          "name": "@harshildarji",
+          "avatar": "https://avatars.githubusercontent.com/u/14276147?s=40&v=4"
+        },
+        {
+          "name": "@pre-commit-ci",
+          "avatar": "https://avatars.githubusercontent.com/in/68672?s=40&v=4"
+        },
+        {
+          "name": "@dhruvmanila",
+          "avatar": "https://avatars.githubusercontent.com/u/67177269?s=40&v=4"
+        },
+        {
+          "name": "@poyea",
+          "avatar": "https://avatars.githubusercontent.com/u/24757020?s=40&v=4"
+        }
+      ],
+      "starsToday": "40"
+    },
+    {
+      "author": "karfly",
+      "repo": "chatgpt_telegram_bot",
+      "description": "",
+      "language": "Python",
+      "url": "https://github.com/karfly/chatgpt_telegram_bot",
+      "stars": "3,729",
+      "forked": "1,174",
+      "builtBy": [
+        {
+          "name": "@karfly",
+          "avatar": "https://avatars.githubusercontent.com/u/7571844?s=40&v=4"
+        },
+        {
+          "name": "@Grynn",
+          "avatar": "https://avatars.githubusercontent.com/u/212880?s=40&v=4"
+        },
+        {
+          "name": "@Fl0p",
+          "avatar": "https://avatars.githubusercontent.com/u/1046777?s=40&v=4"
+        },
+        {
+          "name": "@gordinmitya",
+          "avatar": "https://avatars.githubusercontent.com/u/9286092?s=40&v=4"
+        },
+        {
+          "name": "@Light2Dark",
+          "avatar": "https://avatars.githubusercontent.com/u/19585239?s=40&v=4"
+        }
+      ],
+      "starsToday": "10"
+    },
+    {
+      "author": "Anjok07",
+      "repo": "ultimatevocalremovergui",
+      "description": "GUI for a Vocal Remover that uses Deep Neural Networks.",
+      "language": "Python",
+      "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+      "stars": "8,894",
+      "forked": "651",
+      "builtBy": [
+        {
+          "name": "@Anjok07",
+          "avatar": "https://avatars.githubusercontent.com/u/68268275?s=40&v=4"
+        },
+        {
+          "name": "@DilanBoskan",
+          "avatar": "https://avatars.githubusercontent.com/u/63150890?s=40&v=4"
+        },
+        {
+          "name": "@djkcyl",
+          "avatar": "https://avatars.githubusercontent.com/u/59153990?s=40&v=4"
+        },
+        {
+          "name": "@aufr33",
+          "avatar": "https://avatars.githubusercontent.com/u/65520685?s=40&v=4"
+        },
+        {
+          "name": "@cclauss",
+          "avatar": "https://avatars.githubusercontent.com/u/3709715?s=40&v=4"
+        }
+      ],
+      "starsToday": "31"
+    },
+    {
+      "author": "w-okada",
+      "repo": "voice-changer",
+      "description": "リアルタイムボイスチェンジャー Realtime Voice Changer",
+      "language": "Python",
+      "url": "https://github.com/w-okada/voice-changer",
+      "stars": "8,325",
+      "forked": "943",
+      "builtBy": [
+        {
+          "name": "@w-okada",
+          "avatar": "https://avatars.githubusercontent.com/u/48346627?s=40&v=4"
+        },
+        {
+          "name": "@nadare881",
+          "avatar": "https://avatars.githubusercontent.com/u/23290400?s=40&v=4"
+        },
+        {
+          "name": "@frodo821",
+          "avatar": "https://avatars.githubusercontent.com/u/16219733?s=40&v=4"
+        },
+        {
+          "name": "@Eidenz",
+          "avatar": "https://avatars.githubusercontent.com/u/27901016?s=40&v=4"
+        },
+        {
+          "name": "@TylorShine",
+          "avatar": "https://avatars.githubusercontent.com/u/62419696?s=40&v=4"
+        }
+      ],
+      "starsToday": "145"
+    },
+    {
+      "author": "longyuewangdcu",
+      "repo": "Chinese-Llama-2",
+      "description": "",
+      "language": "Python",
+      "url": "https://github.com/longyuewangdcu/Chinese-Llama-2",
+      "stars": "152",
+      "forked": "10",
+      "builtBy": [
+        {
+          "name": "@seeledu",
+          "avatar": "https://avatars.githubusercontent.com/u/26110916?s=40&v=4"
+        },
+        {
+          "name": "@minghao-wu",
+          "avatar": "https://avatars.githubusercontent.com/u/17817832?s=40&v=4"
+        },
+        {
+          "name": "@longyuewangdcu",
+          "avatar": "https://avatars.githubusercontent.com/u/5949882?s=40&v=4"
+        }
+      ],
+      "starsToday": "57"
+    },
+    {
+      "author": "ReaVNaiL",
+      "repo": "New-Grad-2024",
+      "description": "👋 Hey there new grad🎉! We've put together a collection of full-time job openings for SWE, Quant, PM and tech roles in 2024! 🚀",
+      "language": "Python",
+      "url": "https://github.com/ReaVNaiL/New-Grad-2024",
+      "stars": "2,165",
+      "forked": "120",
+      "builtBy": [
+        {
+          "name": "@ReaVNaiL",
+          "avatar": "https://avatars.githubusercontent.com/u/59776018?s=40&v=4"
+        },
+        {
+          "name": "@mtlogs",
+          "avatar": "https://avatars.githubusercontent.com/u/117412619?s=40&v=4"
+        },
+        {
+          "name": "@varungujarathi9",
+          "avatar": "https://avatars.githubusercontent.com/u/21121816?s=40&v=4"
+        },
+        {
+          "name": "@YukunJ",
+          "avatar": "https://avatars.githubusercontent.com/u/54912779?s=40&v=4"
+        },
+        {
+          "name": "@luke0malley",
+          "avatar": "https://avatars.githubusercontent.com/u/74069556?s=40&v=4"
+        }
+      ],
+      "starsToday": "26"
+    }
+  ],
+  "typescript": [
+    {
+      "author": "microsoft",
+      "repo": "TypeChat",
+      "description": "TypeChat is a library that makes it easy to build natural language interfaces using types.",
+      "language": "TypeScript",
+      "url": "https://github.com/microsoft/TypeChat",
+      "stars": "2,593",
+      "forked": "65",
+      "builtBy": [
+        {
+          "name": "@steveluc",
+          "avatar": "https://avatars.githubusercontent.com/u/4419011?s=40&v=4"
+        },
+        {
+          "name": "@umeshma",
+          "avatar": "https://avatars.githubusercontent.com/u/1616265?s=40&v=4"
+        },
+        {
+          "name": "@DanielRosenwasser",
+          "avatar": "https://avatars.githubusercontent.com/u/972891?s=40&v=4"
+        },
+        {
+          "name": "@ahejlsberg",
+          "avatar": "https://avatars.githubusercontent.com/u/4226954?s=40&v=4"
+        },
+        {
+          "name": "@pierceboggan",
+          "avatar": "https://avatars.githubusercontent.com/u/1091304?s=40&v=4"
+        }
+      ],
+      "starsToday": "533"
+    },
+    {
+      "author": "makeplane",
+      "repo": "plane",
+      "description": "🔥 🔥 🔥 Open Source JIRA, Linear and Height Alternative. Plane helps you track your issues, epics, and product roadmaps in the simplest way possible.",
+      "language": "TypeScript",
+      "url": "https://github.com/makeplane/plane",
+      "stars": "12,286",
+      "forked": "452",
+      "builtBy": [
+        {
+          "name": "@pablohashescobar",
+          "avatar": "https://avatars.githubusercontent.com/u/118773738?s=40&v=4"
+        },
+        {
+          "name": "@aaryan610",
+          "avatar": "https://avatars.githubusercontent.com/u/65252264?s=40&v=4"
+        },
+        {
+          "name": "@anmolsinghbhatia",
+          "avatar": "https://avatars.githubusercontent.com/u/121005188?s=40&v=4"
+        },
+        {
+          "name": "@dakshesh14",
+          "avatar": "https://avatars.githubusercontent.com/u/65905942?s=40&v=4"
+        },
+        {
+          "name": "@vamsi",
+          "avatar": "https://avatars.githubusercontent.com/u/6312587?s=40&v=4"
+        }
+      ],
+      "starsToday": "417"
+    },
+    {
+      "author": "twentyhq",
+      "repo": "twenty",
+      "description": "Building a modern alternative to Salesforce. 🌟 You can star to support our work!",
+      "language": "TypeScript",
+      "url": "https://github.com/twentyhq/twenty",
+      "stars": "2,307",
+      "forked": "89",
+      "builtBy": [
+        {
+          "name": "@charlesBochet",
+          "avatar": "https://avatars.githubusercontent.com/u/12035771?s=40&v=4"
+        },
+        {
+          "name": "@Samox",
+          "avatar": "https://avatars.githubusercontent.com/u/6906559?s=40&v=4"
+        },
+        {
+          "name": "@FelixMalfait",
+          "avatar": "https://avatars.githubusercontent.com/u/6399865?s=40&v=4"
+        },
+        {
+          "name": "@lucasbordeau",
+          "avatar": "https://avatars.githubusercontent.com/u/26528466?s=40&v=4"
+        },
+        {
+          "name": "@emilienchvt",
+          "avatar": "https://avatars.githubusercontent.com/u/18351439?s=40&v=4"
+        }
+      ],
+      "starsToday": "419"
+    },
+    {
+      "author": "FuelLabs",
+      "repo": "fuels-ts",
+      "description": "Fuel Network Typescript SDK",
+      "language": "TypeScript",
+      "url": "https://github.com/FuelLabs/fuels-ts",
+      "stars": "7,112",
+      "forked": "209",
+      "builtBy": [
+        {
+          "name": "@luizstacio",
+          "avatar": "https://avatars.githubusercontent.com/u/3941923?s=40&v=4"
+        },
+        {
+          "name": "@arboleya",
+          "avatar": "https://avatars.githubusercontent.com/u/26660?s=40&v=4"
+        },
+        {
+          "name": "@AlicanC",
+          "avatar": "https://avatars.githubusercontent.com/u/412180?s=40&v=4"
+        },
+        {
+          "name": "@camsjams",
+          "avatar": "https://avatars.githubusercontent.com/u/833485?s=40&v=4"
+        },
+        {
+          "name": "@github-actions",
+          "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+        }
+      ],
+      "starsToday": "543"
+    },
+    {
+      "author": "FlowiseAI",
+      "repo": "Flowise",
+      "description": "Drag & drop UI to build your customized LLM flow",
+      "language": "TypeScript",
+      "url": "https://github.com/FlowiseAI/Flowise",
+      "stars": "11,115",
+      "forked": "3,991",
+      "builtBy": [
+        {
+          "name": "@HenryHengZJ",
+          "avatar": "https://avatars.githubusercontent.com/u/26460777?s=40&v=4"
+        },
+        {
+          "name": "@chungyau97",
+          "avatar": "https://avatars.githubusercontent.com/u/33013947?s=40&v=4"
+        },
+        {
+          "name": "@govind-kumarr",
+          "avatar": "https://avatars.githubusercontent.com/u/106414173?s=40&v=4"
+        },
+        {
+          "name": "@vjsai",
+          "avatar": "https://avatars.githubusercontent.com/u/405556?s=40&v=4"
+        },
+        {
+          "name": "@atishamte",
+          "avatar": "https://avatars.githubusercontent.com/u/8375139?s=40&v=4"
+        }
+      ],
+      "starsToday": "65"
+    },
+    {
+      "author": "yangshun",
+      "repo": "tech-interview-handbook",
+      "description": "💯 Curated coding interview preparation materials for busy software engineers",
+      "language": "TypeScript",
+      "url": "https://github.com/yangshun/tech-interview-handbook",
+      "stars": "93,249",
+      "forked": "12,083",
+      "builtBy": [
+        {
+          "name": "@yangshun",
+          "avatar": "https://avatars.githubusercontent.com/u/1315101?s=40&v=4"
+        },
+        {
+          "name": "@keanecjy",
+          "avatar": "https://avatars.githubusercontent.com/u/65328119?s=40&v=4"
+        },
+        {
+          "name": "@BryannYeap",
+          "avatar": "https://avatars.githubusercontent.com/u/77266823?s=40&v=4"
+        },
+        {
+          "name": "@jeffsieu",
+          "avatar": "https://avatars.githubusercontent.com/u/8487294?s=40&v=4"
+        },
+        {
+          "name": "@s7u4rt99",
+          "avatar": "https://avatars.githubusercontent.com/u/77237808?s=40&v=4"
+        }
+      ],
+      "starsToday": "43"
+    },
+    {
+      "author": "calcom",
+      "repo": "cal.com",
+      "description": "Scheduling infrastructure for absolutely everyone.",
+      "language": "TypeScript",
+      "url": "https://github.com/calcom/cal.com",
+      "stars": "21,445",
+      "forked": "3,389",
+      "builtBy": [
+        {
+          "name": "@zomars",
+          "avatar": "https://avatars.githubusercontent.com/u/3504472?s=40&v=4"
+        },
+        {
+          "name": "@PeerRich",
+          "avatar": "https://avatars.githubusercontent.com/u/8019099?s=40&v=4"
+        },
+        {
+          "name": "@emrysal",
+          "avatar": "https://avatars.githubusercontent.com/u/1046695?s=40&v=4"
+        },
+        {
+          "name": "@crowdin-bot",
+          "avatar": "https://avatars.githubusercontent.com/u/58779643?s=40&v=4"
+        },
+        {
+          "name": "@hariombalhara",
+          "avatar": "https://avatars.githubusercontent.com/u/1780212?s=40&v=4"
+        }
+      ],
+      "starsToday": "64"
+    },
+    {
+      "author": "hoppscotch",
+      "repo": "hoppscotch",
+      "description": "👽 Open source API development ecosystem - https://hoppscotch.io",
+      "language": "TypeScript",
+      "url": "https://github.com/hoppscotch/hoppscotch",
+      "stars": "52,937",
+      "forked": "3,631",
+      "builtBy": [
+        {
+          "name": "@liyasthomas",
+          "avatar": "https://avatars.githubusercontent.com/u/10395817?s=40&v=4"
+        },
+        {
+          "name": "@AndrewBastin",
+          "avatar": "https://avatars.githubusercontent.com/u/9131943?s=40&v=4"
+        },
+        {
+          "name": "@dependabot-preview",
+          "avatar": "https://avatars.githubusercontent.com/in/2141?s=40&v=4"
+        },
+        {
+          "name": "@jamesgeorge007",
+          "avatar": "https://avatars.githubusercontent.com/u/25279263?s=40&v=4"
+        },
+        {
+          "name": "@balub",
+          "avatar": "https://avatars.githubusercontent.com/u/14091627?s=40&v=4"
+        }
+      ],
+      "starsToday": "266"
+    },
+    {
+      "author": "guangzhengli",
+      "repo": "ChatFiles",
+      "description": "Document Chatbot — multiple files. Powered by GPT / Embedding.",
+      "language": "TypeScript",
+      "url": "https://github.com/guangzhengli/ChatFiles",
+      "stars": "2,503",
+      "forked": "381",
+      "builtBy": [
+        {
+          "name": "@guangzhengli",
+          "avatar": "https://avatars.githubusercontent.com/u/39078991?s=40&v=4"
+        },
+        {
+          "name": "@mrcashcash",
+          "avatar": "https://avatars.githubusercontent.com/u/1657972?s=40&v=4"
+        },
+        {
+          "name": "@qazxcdswe123",
+          "avatar": "https://avatars.githubusercontent.com/u/29861494?s=40&v=4"
+        },
+        {
+          "name": "@gunjan5",
+          "avatar": "https://avatars.githubusercontent.com/u/5966968?s=40&v=4"
+        },
+        {
+          "name": "@WyattJia",
+          "avatar": "https://avatars.githubusercontent.com/u/8580364?s=40&v=4"
+        }
+      ],
+      "starsToday": "16"
+    },
+    {
+      "author": "zzzgydi",
+      "repo": "clash-verge",
+      "description": "A Clash GUI based on tauri. Supports Windows, macOS and Linux.",
+      "language": "TypeScript",
+      "url": "https://github.com/zzzgydi/clash-verge",
+      "stars": "5,843",
+      "forked": "363",
+      "builtBy": [
+        {
+          "name": "@zzzgydi",
+          "avatar": "https://avatars.githubusercontent.com/u/27361820?s=40&v=4"
+        },
+        {
+          "name": "@FoundTheWOUT",
+          "avatar": "https://avatars.githubusercontent.com/u/47922588?s=40&v=4"
+        },
+        {
+          "name": "@inRm3D",
+          "avatar": "https://avatars.githubusercontent.com/u/64240055?s=40&v=4"
+        },
+        {
+          "name": "@moeshin",
+          "avatar": "https://avatars.githubusercontent.com/u/28248888?s=40&v=4"
+        },
+        {
+          "name": "@Limsanity",
+          "avatar": "https://avatars.githubusercontent.com/u/31369862?s=40&v=4"
+        }
+      ],
+      "starsToday": "18"
+    },
+    {
+      "author": "winglang",
+      "repo": "wing",
+      "description": "The Wing Programming Language",
+      "language": "TypeScript",
+      "url": "https://github.com/winglang/wing",
+      "stars": "1,444",
+      "forked": "45",
+      "builtBy": [
+        {
+          "name": "@MarkMcCulloh",
+          "avatar": "https://avatars.githubusercontent.com/u/1237390?s=40&v=4"
+        },
+        {
+          "name": "@Chriscbr",
+          "avatar": "https://avatars.githubusercontent.com/u/5008987?s=40&v=4"
+        },
+        {
+          "name": "@ainvoner",
+          "avatar": "https://avatars.githubusercontent.com/u/2538825?s=40&v=4"
+        },
+        {
+          "name": "@skyrpex",
+          "avatar": "https://avatars.githubusercontent.com/u/1077520?s=40&v=4"
+        },
+        {
+          "name": "@eladb",
+          "avatar": "https://avatars.githubusercontent.com/u/598796?s=40&v=4"
+        }
+      ],
+      "starsToday": "29"
+    },
+    {
+      "author": "lensterxyz",
+      "repo": "lenster",
+      "description": "Lenster is a decentralized and permissionless social media app built with Lens Protocol 🌿",
+      "language": "TypeScript",
+      "url": "https://github.com/lensterxyz/lenster",
+      "stars": "20,816",
+      "forked": "1,223",
+      "builtBy": [
+        {
+          "name": "@bigint",
+          "avatar": "https://avatars.githubusercontent.com/u/69431456?s=40&v=4"
+        },
+        {
+          "name": "@dependabot",
+          "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        },
+        {
+          "name": "@github-actions",
+          "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+        },
+        {
+          "name": "@crowdin-bot",
+          "avatar": "https://avatars.githubusercontent.com/u/58779643?s=40&v=4"
+        },
+        {
+          "name": "@sasicodes",
+          "avatar": "https://avatars.githubusercontent.com/u/29498872?s=40&v=4"
+        }
+      ],
+      "starsToday": "84"
+    },
+    {
+      "author": "sonipranjal",
+      "repo": "ultimate-twitter-clone",
+      "description": "",
+      "language": "TypeScript",
+      "url": "https://github.com/sonipranjal/ultimate-twitter-clone",
+      "stars": "59",
+      "forked": "20",
+      "builtBy": [
+        {
+          "name": "@sonipranjal",
+          "avatar": "https://avatars.githubusercontent.com/u/43893639?s=40&v=4"
+        }
+      ],
+      "starsToday": "12"
+    },
+    {
+      "author": "adrianhajdin",
+      "repo": "project_nextjs13_flexibble",
+      "description": "",
+      "language": "TypeScript",
+      "url": "https://github.com/adrianhajdin/project_nextjs13_flexibble",
+      "stars": "364",
+      "forked": "74",
+      "builtBy": [
+        {
+          "name": "@adrianhajdin",
+          "avatar": "https://avatars.githubusercontent.com/u/24898559?s=40&v=4"
+        },
+        {
+          "name": "@TidbitsJS",
+          "avatar": "https://avatars.githubusercontent.com/u/67959015?s=40&v=4"
+        }
+      ],
+      "starsToday": "5"
+    },
+    {
+      "author": "freeCodeCamp",
+      "repo": "freeCodeCamp",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn to code for free.",
+      "language": "TypeScript",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "stars": "370,229",
+      "forked": "32,947",
+      "builtBy": [
+        {
+          "name": "@raisedadead",
+          "avatar": "https://avatars.githubusercontent.com/u/1884376?s=40&v=4"
+        },
+        {
+          "name": "@renovate-bot",
+          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4"
+        },
+        {
+          "name": "@sahat",
+          "avatar": "https://avatars.githubusercontent.com/u/544954?s=40&v=4"
+        },
+        {
+          "name": "@camperbot",
+          "avatar": "https://avatars.githubusercontent.com/u/13561988?s=40&v=4"
+        },
+        {
+          "name": "@ojeytonwilliams",
+          "avatar": "https://avatars.githubusercontent.com/u/15801806?s=40&v=4"
+        }
+      ],
+      "starsToday": "50"
+    },
+    {
+      "author": "misskey-dev",
+      "repo": "misskey",
+      "description": "🌎 An interplanetary microblogging platform 🚀",
+      "language": "TypeScript",
+      "url": "https://github.com/misskey-dev/misskey",
+      "stars": "7,808",
+      "forked": "998",
+      "builtBy": [
+        {
+          "name": "@syuilo",
+          "avatar": "https://avatars.githubusercontent.com/u/4439005?s=40&v=4"
+        },
+        {
+          "name": "@greenkeeper",
+          "avatar": "https://avatars.githubusercontent.com/in/505?s=40&v=4"
+        },
+        {
+          "name": "@tamaina",
+          "avatar": "https://avatars.githubusercontent.com/u/7973572?s=40&v=4"
+        },
+        {
+          "name": "@acid-chicken",
+          "avatar": "https://avatars.githubusercontent.com/u/20679825?s=40&v=4"
+        },
+        {
+          "name": "@mei23",
+          "avatar": "https://avatars.githubusercontent.com/u/30769358?s=40&v=4"
+        }
+      ],
+      "starsToday": "12"
+    },
+    {
+      "author": "joschan21",
+      "repo": "nextjs-realtime-chat",
+      "description": "A performant and reliable realtime-chat-app built with NextJS 13",
+      "language": "TypeScript",
+      "url": "https://github.com/joschan21/nextjs-realtime-chat",
+      "stars": "487",
+      "forked": "81",
+      "builtBy": [
+        {
+          "name": "@joschan21",
+          "avatar": "https://avatars.githubusercontent.com/u/101584158?s=40&v=4"
+        }
+      ],
+      "starsToday": "6"
+    },
+    {
+      "author": "labring",
+      "repo": "FastGPT",
+      "description": "A platform that uses the OpenAI API to quickly build an AI knowledge base, supporting many-to-many relationships.",
+      "language": "TypeScript",
+      "url": "https://github.com/labring/FastGPT",
+      "stars": "2,224",
+      "forked": "509",
+      "builtBy": [
+        {
+          "name": "@c121914yu",
+          "avatar": "https://avatars.githubusercontent.com/u/50446880?s=40&v=4"
+        },
+        {
+          "name": "@stakeswky",
+          "avatar": "https://avatars.githubusercontent.com/u/64798754?s=40&v=4"
+        },
+        {
+          "name": "@moonrailgun",
+          "avatar": "https://avatars.githubusercontent.com/u/6964737?s=40&v=4"
+        },
+        {
+          "name": "@xiao-jay",
+          "avatar": "https://avatars.githubusercontent.com/u/87080562?s=40&v=4"
+        },
+        {
+          "name": "@fanux",
+          "avatar": "https://avatars.githubusercontent.com/u/8912557?s=40&v=4"
+        }
+      ],
+      "starsToday": "16"
+    },
+    {
+      "author": "home-assistant",
+      "repo": "frontend",
+      "description": "🍭 Frontend for Home Assistant",
+      "language": "TypeScript",
+      "url": "https://github.com/home-assistant/frontend",
+      "stars": "3,150",
+      "forked": "2,123",
+      "builtBy": [
+        {
+          "name": "@bramkragten",
+          "avatar": "https://avatars.githubusercontent.com/u/5662298?s=40&v=4"
+        },
+        {
+          "name": "@balloob",
+          "avatar": "https://avatars.githubusercontent.com/u/1444314?s=40&v=4"
+        },
+        {
+          "name": "@zsarnett",
+          "avatar": "https://avatars.githubusercontent.com/u/18730868?s=40&v=4"
+        },
+        {
+          "name": "@ludeeus",
+          "avatar": "https://avatars.githubusercontent.com/u/15093472?s=40&v=4"
+        },
+        {
+          "name": "@spacegaier",
+          "avatar": "https://avatars.githubusercontent.com/u/114137?s=40&v=4"
+        }
+      ],
+      "starsToday": "1 star today"
+    },
+    {
+      "author": "GoogleChromeLabs",
+      "repo": "squoosh",
+      "description": "Make images smaller using best-in-class codecs, right in the browser.",
+      "language": "TypeScript",
+      "url": "https://github.com/GoogleChromeLabs/squoosh",
+      "stars": "19,176",
+      "forked": "1,336",
+      "builtBy": [
+        {
+          "name": "@surma",
+          "avatar": "https://avatars.githubusercontent.com/u/234957?s=40&v=4"
+        },
+        {
+          "name": "@jakearchibald",
+          "avatar": "https://avatars.githubusercontent.com/u/93594?s=40&v=4"
+        },
+        {
+          "name": "@renovate",
+          "avatar": "https://avatars.githubusercontent.com/in/2740?s=40&v=4"
+        },
+        {
+          "name": "@RReverser",
+          "avatar": "https://avatars.githubusercontent.com/u/557590?s=40&v=4"
+        },
+        {
+          "name": "@developit",
+          "avatar": "https://avatars.githubusercontent.com/u/105127?s=40&v=4"
+        }
+      ],
+      "starsToday": "30"
+    },
+    {
+      "author": "OneUptime",
+      "repo": "oneuptime",
+      "description": "OneUptime is an open-source complete observability platform.",
+      "language": "TypeScript",
+      "url": "https://github.com/OneUptime/oneuptime",
+      "stars": "1,198",
+      "forked": "63",
+      "builtBy": [
+        {
+          "name": "@nawazdhandala",
+          "avatar": "https://avatars.githubusercontent.com/u/2697338?s=40&v=4"
+        },
+        {
+          "name": "@Deityhub",
+          "avatar": "https://avatars.githubusercontent.com/u/27732865?s=40&v=4"
+        },
+        {
+          "name": "@simlarsen",
+          "avatar": "https://avatars.githubusercontent.com/u/104437376?s=40&v=4"
+        },
+        {
+          "name": "@bunday",
+          "avatar": "https://avatars.githubusercontent.com/u/13808341?s=40&v=4"
+        },
+        {
+          "name": "@adeoluwadavid",
+          "avatar": "https://avatars.githubusercontent.com/u/28487725?s=40&v=4"
+        }
+      ],
+      "starsToday": "75"
+    },
+    {
+      "author": "AntonioErdeljac",
+      "repo": "next13-ai-saas",
+      "description": "",
+      "language": "TypeScript",
+      "url": "https://github.com/AntonioErdeljac/next13-ai-saas",
+      "stars": "274",
+      "forked": "69",
+      "builtBy": [
+        {
+          "name": "@AntonioErdeljac",
+          "avatar": "https://avatars.githubusercontent.com/u/23248726?s=40&v=4"
+        }
+      ],
+      "starsToday": "29"
+    },
+    {
+      "author": "trpc",
+      "repo": "trpc",
+      "description": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
+      "language": "TypeScript",
+      "url": "https://github.com/trpc/trpc",
+      "stars": "27,345",
+      "forked": "946",
+      "builtBy": [
+        {
+          "name": "@KATT",
+          "avatar": "https://avatars.githubusercontent.com/u/459267?s=40&v=4"
+        },
+        {
+          "name": "@dependabot",
+          "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        },
+        {
+          "name": "@kodiakhq",
+          "avatar": "https://avatars.githubusercontent.com/in/29196?s=40&v=4"
+        },
+        {
+          "name": "@allcontributors",
+          "avatar": "https://avatars.githubusercontent.com/in/23186?s=40&v=4"
+        },
+        {
+          "name": "@renovate",
+          "avatar": "https://avatars.githubusercontent.com/in/2740?s=40&v=4"
+        }
+      ],
+      "starsToday": "15"
+    },
+    {
+      "author": "balena-io",
+      "repo": "etcher",
+      "description": "Flash OS images to SD cards & USB drives, safely and easily.",
+      "language": "TypeScript",
+      "url": "https://github.com/balena-io/etcher",
+      "stars": "25,986",
+      "forked": "1,923",
+      "builtBy": [
+        {
+          "name": "@jviotti",
+          "avatar": "https://avatars.githubusercontent.com/u/2192773?s=40&v=4"
+        },
+        {
+          "name": "@zvin",
+          "avatar": "https://avatars.githubusercontent.com/u/180331?s=40&v=4"
+        },
+        {
+          "name": "@jhermsmeier",
+          "avatar": "https://avatars.githubusercontent.com/u/244907?s=40&v=4"
+        },
+        {
+          "name": "@thundron",
+          "avatar": "https://avatars.githubusercontent.com/u/5888446?s=40&v=4"
+        },
+        {
+          "name": "@balena-ci",
+          "avatar": "https://avatars.githubusercontent.com/u/34882892?s=40&v=4"
+        }
+      ],
+      "starsToday": "11"
+    },
+    {
+      "author": "catppuccin",
+      "repo": "catppuccin",
+      "description": "😸 Soothing pastel theme for the high-spirited!",
+      "language": "TypeScript",
+      "url": "https://github.com/catppuccin/catppuccin",
+      "stars": "8,337",
+      "forked": "178",
+      "builtBy": [
+        {
+          "name": "@Pocco81",
+          "avatar": "https://avatars.githubusercontent.com/u/58336662?s=40&v=4"
+        },
+        {
+          "name": "@nekowinston",
+          "avatar": "https://avatars.githubusercontent.com/u/79978224?s=40&v=4"
+        },
+        {
+          "name": "@sgoudham",
+          "avatar": "https://avatars.githubusercontent.com/u/58985301?s=40&v=4"
+        },
+        {
+          "name": "@andreasgrafen",
+          "avatar": "https://avatars.githubusercontent.com/u/35840154?s=40&v=4"
+        },
+        {
+          "name": "@backwardspy",
+          "avatar": "https://avatars.githubusercontent.com/u/289746?s=40&v=4"
+        }
+      ],
+      "starsToday": "7"
+    }
+  ],
+  "go": [
+    {
+      "author": "Narasimha1997",
+      "repo": "fake-sms",
+      "description": "A simple command line tool using which you can skip phone number based SMS verification by using a temporary phone number that acts like a proxy.",
+      "language": "Go",
+      "url": "https://github.com/Narasimha1997/fake-sms",
+      "stars": "1,327",
+      "forked": "105",
+      "builtBy": [
+        {
+          "name": "@Narasimha1997",
+          "avatar": "https://avatars.githubusercontent.com/u/20423357?s=40&v=4"
+        }
+      ],
+      "starsToday": "38"
+    },
+    {
+      "author": "go-skynet",
+      "repo": "LocalAI",
+      "description": "🤖 Self-hosted, community-driven, local OpenAI-compatible API. Drop-in replacement for OpenAI running LLMs on consumer-grade hardware. Free Open Source OpenAI alternative. No GPU required. LocalAI is an API to run ggml compatible models: llama, gpt4all, rwkv, whisper, vicuna, koala, gpt4all-j, cerebras, falcon, dolly, starcoder, and many other",
+      "language": "Go",
+      "url": "https://github.com/go-skynet/LocalAI",
+      "stars": "8,916",
+      "forked": "804",
+      "builtBy": [
+        {
+          "name": "@mudler",
+          "avatar": "https://avatars.githubusercontent.com/u/2420543?s=40&v=4"
+        },
+        {
+          "name": "@renovate",
+          "avatar": "https://avatars.githubusercontent.com/in/2740?s=40&v=4"
+        },
+        {
+          "name": "@ci-robbot",
+          "avatar": "https://avatars.githubusercontent.com/u/105103991?s=40&v=4"
+        },
+        {
+          "name": "@mkellerman",
+          "avatar": "https://avatars.githubusercontent.com/u/9411143?s=40&v=4"
+        },
+        {
+          "name": "@TylerGillson",
+          "avatar": "https://avatars.githubusercontent.com/u/1795270?s=40&v=4"
+        }
+      ],
+      "starsToday": "119"
+    },
+    {
+      "author": "Edouard127",
+      "repo": "reddit-placebot-2023",
+      "description": "A bot for r/place that doesn't use the api",
+      "language": "Go",
+      "url": "https://github.com/Edouard127/reddit-placebot-2023",
+      "stars": "46",
+      "forked": "12",
+      "builtBy": [
+        {
+          "name": "@Edouard127",
+          "avatar": "https://avatars.githubusercontent.com/u/46357922?s=40&v=4"
+        }
+      ],
+      "starsToday": "21"
+    },
+    {
+      "author": "XIU2",
+      "repo": "CloudflareSpeedTest",
+      "description": "🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 网站 IP ~",
+      "language": "Go",
+      "url": "https://github.com/XIU2/CloudflareSpeedTest",
+      "stars": "11,728",
+      "forked": "2,572",
+      "builtBy": [
+        {
+          "name": "@XIU2",
+          "avatar": "https://avatars.githubusercontent.com/u/54703944?s=40&v=4"
+        },
+        {
+          "name": "@seek4self",
+          "avatar": "https://avatars.githubusercontent.com/u/36224405?s=40&v=4"
+        },
+        {
+          "name": "@Spedoske",
+          "avatar": "https://avatars.githubusercontent.com/u/52339623?s=40&v=4"
+        },
+        {
+          "name": "@mikuru996",
+          "avatar": "https://avatars.githubusercontent.com/u/74881998?s=40&v=4"
+        },
+        {
+          "name": "@CrazyBoyFeng",
+          "avatar": "https://avatars.githubusercontent.com/u/1733254?s=40&v=4"
+        }
+      ],
+      "starsToday": "48"
+    },
+    {
+      "author": "jpillora",
+      "repo": "chisel",
+      "description": "A fast TCP/UDP tunnel over HTTP",
+      "language": "Go",
+      "url": "https://github.com/jpillora/chisel",
+      "stars": "9,430",
+      "forked": "1,120",
+      "builtBy": [
+        {
+          "name": "@jpillora",
+          "avatar": "https://avatars.githubusercontent.com/u/633843?s=40&v=4"
+        },
+        {
+          "name": "@noahsbwilliams",
+          "avatar": "https://avatars.githubusercontent.com/u/28913089?s=40&v=4"
+        },
+        {
+          "name": "@aus",
+          "avatar": "https://avatars.githubusercontent.com/u/549081?s=40&v=4"
+        },
+        {
+          "name": "@sunshineco",
+          "avatar": "https://avatars.githubusercontent.com/u/163641?s=40&v=4"
+        },
+        {
+          "name": "@Meteorite",
+          "avatar": "https://avatars.githubusercontent.com/u/1032209?s=40&v=4"
+        }
+      ],
+      "starsToday": "33"
+    },
+    {
+      "author": "XTLS",
+      "repo": "Xray-core",
+      "description": "Xray, Penetrates Everything. Also the best v2ray-core, with XTLS support. Fully compatible configuration.",
+      "language": "Go",
+      "url": "https://github.com/XTLS/Xray-core",
+      "stars": "15,126",
+      "forked": "2,394",
+      "builtBy": [
+        {
+          "name": "@RPRX",
+          "avatar": "https://avatars.githubusercontent.com/u/63339210?s=40&v=4"
+        },
+        {
+          "name": "@yuhan6665",
+          "avatar": "https://avatars.githubusercontent.com/u/1588741?s=40&v=4"
+        },
+        {
+          "name": "@dependabot",
+          "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        },
+        {
+          "name": "@nekohasekai",
+          "avatar": "https://avatars.githubusercontent.com/u/56506714?s=40&v=4"
+        },
+        {
+          "name": "@badO1a5A90",
+          "avatar": "https://avatars.githubusercontent.com/u/4637240?s=40&v=4"
+        }
+      ],
+      "starsToday": "13"
+    },
+    {
+      "author": "Dreamacro",
+      "repo": "clash",
+      "description": "A rule-based tunnel in Go.",
+      "language": "Go",
+      "url": "https://github.com/Dreamacro/clash",
+      "stars": "44,786",
+      "forked": "5,782",
+      "builtBy": [
+        {
+          "name": "@Dreamacro",
+          "avatar": "https://avatars.githubusercontent.com/u/8615343?s=40&v=4"
+        },
+        {
+          "name": "@Kr328",
+          "avatar": "https://avatars.githubusercontent.com/u/39107975?s=40&v=4"
+        },
+        {
+          "name": "@beyondkmp",
+          "avatar": "https://avatars.githubusercontent.com/u/5462444?s=40&v=4"
+        },
+        {
+          "name": "@BirkhoffLee",
+          "avatar": "https://avatars.githubusercontent.com/u/8148095?s=40&v=4"
+        },
+        {
+          "name": "@comzyh",
+          "avatar": "https://avatars.githubusercontent.com/u/1068203?s=40&v=4"
+        }
+      ],
+      "starsToday": "36"
+    },
+    {
+      "author": "pocketbase",
+      "repo": "pocketbase",
+      "description": "Open Source realtime backend in 1 file",
+      "language": "Go",
+      "url": "https://github.com/pocketbase/pocketbase",
+      "stars": "24,767",
+      "forked": "1,012",
+      "builtBy": [
+        {
+          "name": "@ganigeorgiev",
+          "avatar": "https://avatars.githubusercontent.com/u/8248071?s=40&v=4"
+        },
+        {
+          "name": "@ValleyZw",
+          "avatar": "https://avatars.githubusercontent.com/u/43366254?s=40&v=4"
+        },
+        {
+          "name": "@yuxiang-gao",
+          "avatar": "https://avatars.githubusercontent.com/u/17144564?s=40&v=4"
+        },
+        {
+          "name": "@dschissler",
+          "avatar": "https://avatars.githubusercontent.com/u/3968727?s=40&v=4"
+        },
+        {
+          "name": "@MarvinJWendt",
+          "avatar": "https://avatars.githubusercontent.com/u/31022056?s=40&v=4"
+        }
+      ],
+      "starsToday": "17"
+    },
+    {
+      "author": "spacemeshos",
+      "repo": "go-spacemesh",
+      "description": "Go Implementation of the Spacemesh protocol full node. 💾⏰💪",
+      "language": "Go",
+      "url": "https://github.com/spacemeshos/go-spacemesh",
+      "stars": "629",
+      "forked": "170",
+      "builtBy": [
+        {
+          "name": "@avive",
+          "avatar": "https://avatars.githubusercontent.com/u/96002?s=40&v=4"
+        },
+        {
+          "name": "@y0sher",
+          "avatar": "https://avatars.githubusercontent.com/u/2600603?s=40&v=4"
+        },
+        {
+          "name": "@almogdepaz",
+          "avatar": "https://avatars.githubusercontent.com/u/25171429?s=40&v=4"
+        },
+        {
+          "name": "@dshulyak",
+          "avatar": "https://avatars.githubusercontent.com/u/1964576?s=40&v=4"
+        },
+        {
+          "name": "@countvonzero",
+          "avatar": "https://avatars.githubusercontent.com/u/30611210?s=40&v=4"
+        }
+      ],
+      "starsToday": "2"
+    },
+    {
+      "author": "nats-io",
+      "repo": "nats-server",
+      "description": "High-Performance server for NATS.io, the cloud and edge native messaging system.",
+      "language": "Go",
+      "url": "https://github.com/nats-io/nats-server",
+      "stars": "13,217",
+      "forked": "1,265",
+      "builtBy": [
+        {
+          "name": "@derekcollison",
+          "avatar": "https://avatars.githubusercontent.com/u/90097?s=40&v=4"
+        },
+        {
+          "name": "@kozlovic",
+          "avatar": "https://avatars.githubusercontent.com/u/13736691?s=40&v=4"
+        },
+        {
+          "name": "@matthiashanel",
+          "avatar": "https://avatars.githubusercontent.com/u/19881388?s=40&v=4"
+        },
+        {
+          "name": "@ripienaar",
+          "avatar": "https://avatars.githubusercontent.com/u/82342?s=40&v=4"
+        },
+        {
+          "name": "@wallyqs",
+          "avatar": "https://avatars.githubusercontent.com/u/26195?s=40&v=4"
+        }
+      ],
+      "starsToday": "106"
+    },
+    {
+      "author": "meshery",
+      "repo": "meshery",
+      "description": "Meshery, the cloud native manager",
+      "language": "Go",
+      "url": "https://github.com/meshery/meshery",
+      "stars": "2,640",
+      "forked": "1,075",
+      "builtBy": [
+        {
+          "name": "@leecalcote",
+          "avatar": "https://avatars.githubusercontent.com/u/7570704?s=40&v=4"
+        },
+        {
+          "name": "@Revolyssup",
+          "avatar": "https://avatars.githubusercontent.com/u/43276904?s=40&v=4"
+        },
+        {
+          "name": "@Abhishek-kumar09",
+          "avatar": "https://avatars.githubusercontent.com/u/48255244?s=40&v=4"
+        },
+        {
+          "name": "@girishranganathan",
+          "avatar": "https://avatars.githubusercontent.com/u/31675149?s=40&v=4"
+        },
+        {
+          "name": "@theBeginner86",
+          "avatar": "https://avatars.githubusercontent.com/u/73700530?s=40&v=4"
+        }
+      ],
+      "starsToday": "18"
+    },
+    {
+      "author": "juanfont",
+      "repo": "headscale",
+      "description": "An open source, self-hosted implementation of the Tailscale control server",
+      "language": "Go",
+      "url": "https://github.com/juanfont/headscale",
+      "stars": "14,289",
+      "forked": "852",
+      "builtBy": [
+        {
+          "name": "@kradalby",
+          "avatar": "https://avatars.githubusercontent.com/u/98431?s=40&v=4"
+        },
+        {
+          "name": "@juanfont",
+          "avatar": "https://avatars.githubusercontent.com/u/181059?s=40&v=4"
+        },
+        {
+          "name": "@restanrm",
+          "avatar": "https://avatars.githubusercontent.com/u/4344371?s=40&v=4"
+        },
+        {
+          "name": "@cure",
+          "avatar": "https://avatars.githubusercontent.com/u/149135?s=40&v=4"
+        },
+        {
+          "name": "@github-actions",
+          "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+        }
+      ],
+      "starsToday": "25"
+    },
+    {
+      "author": "AdguardTeam",
+      "repo": "AdGuardHome",
+      "description": "Network-wide ads & trackers blocking DNS server",
+      "language": "Go",
+      "url": "https://github.com/AdguardTeam/AdGuardHome",
+      "stars": "17,886",
+      "forked": "1,499",
+      "builtBy": [
+        {
+          "name": "@szolin",
+          "avatar": "https://avatars.githubusercontent.com/u/38690158?s=40&v=4"
+        },
+        {
+          "name": "@ainar-g",
+          "avatar": "https://avatars.githubusercontent.com/u/4964986?s=40&v=4"
+        },
+        {
+          "name": "@ameshkov",
+          "avatar": "https://avatars.githubusercontent.com/u/5947035?s=40&v=4"
+        },
+        {
+          "name": "@IldarKamalov",
+          "avatar": "https://avatars.githubusercontent.com/u/2804667?s=40&v=4"
+        },
+        {
+          "name": "@hmage",
+          "avatar": "https://avatars.githubusercontent.com/u/739119?s=40&v=4"
+        }
+      ],
+      "starsToday": "10"
+    },
+    {
+      "author": "siderolabs",
+      "repo": "talos",
+      "description": "Talos Linux is a modern Linux distribution built for Kubernetes.",
+      "language": "Go",
+      "url": "https://github.com/siderolabs/talos",
+      "stars": "4,063",
+      "forked": "330",
+      "builtBy": [
+        {
+          "name": "@smira",
+          "avatar": "https://avatars.githubusercontent.com/u/55211?s=40&v=4"
+        },
+        {
+          "name": "@andrewrynhard",
+          "avatar": "https://avatars.githubusercontent.com/u/3383143?s=40&v=4"
+        },
+        {
+          "name": "@frezbo",
+          "avatar": "https://avatars.githubusercontent.com/u/18496730?s=40&v=4"
+        },
+        {
+          "name": "@rsmitty",
+          "avatar": "https://avatars.githubusercontent.com/u/1529818?s=40&v=4"
+        },
+        {
+          "name": "@Unix4ever",
+          "avatar": "https://avatars.githubusercontent.com/u/830532?s=40&v=4"
+        }
+      ],
+      "starsToday": "5"
+    },
+    {
+      "author": "photoprism",
+      "repo": "photoprism",
+      "description": "AI-Powered Photos App for the Decentralized Web 🌈💎✨",
+      "language": "Go",
+      "url": "https://github.com/photoprism/photoprism",
+      "stars": "27,845",
+      "forked": "1,555",
+      "builtBy": [
+        {
+          "name": "@lastzero",
+          "avatar": "https://avatars.githubusercontent.com/u/301686?s=40&v=4"
+        },
+        {
+          "name": "@graciousgrey",
+          "avatar": "https://avatars.githubusercontent.com/u/15210372?s=40&v=4"
+        },
+        {
+          "name": "@weblate",
+          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4"
+        },
+        {
+          "name": "@photoprismci",
+          "avatar": "https://avatars.githubusercontent.com/u/99031877?s=40&v=4"
+        },
+        {
+          "name": "@jean-louis67",
+          "avatar": "https://avatars.githubusercontent.com/u/65403912?s=40&v=4"
+        }
+      ],
+      "starsToday": "18"
+    },
+    {
+      "author": "weaviate",
+      "repo": "weaviate",
+      "description": "Weaviate is an open source vector database that stores both objects and vectors, allowing for combining vector search with structured filtering with the fault-tolerance and scalability of a cloud-native database, all accessible through GraphQL, REST, and various language clients.",
+      "language": "Go",
+      "url": "https://github.com/weaviate/weaviate",
+      "stars": "6,889",
+      "forked": "408",
+      "builtBy": [
+        {
+          "name": "@etiennedi",
+          "avatar": "https://avatars.githubusercontent.com/u/8974479?s=40&v=4"
+        },
+        {
+          "name": "@bobvanluijt",
+          "avatar": "https://avatars.githubusercontent.com/u/5509162?s=40&v=4"
+        },
+        {
+          "name": "@antas-marcin",
+          "avatar": "https://avatars.githubusercontent.com/u/11875846?s=40&v=4"
+        },
+        {
+          "name": "@dirkkul",
+          "avatar": "https://avatars.githubusercontent.com/u/5353192?s=40&v=4"
+        },
+        {
+          "name": "@johnciocoiu",
+          "avatar": "https://avatars.githubusercontent.com/u/5427028?s=40&v=4"
+        }
+      ],
+      "starsToday": "16"
+    },
+    {
+      "author": "v2fly",
+      "repo": "domain-list-community",
+      "description": "Community managed domain list. Generate geosite.dat for V2Ray.",
+      "language": "Go",
+      "url": "https://github.com/v2fly/domain-list-community",
+      "stars": "2,914",
+      "forked": "600",
+      "builtBy": [
+        {
+          "name": "@Loyalsoldier",
+          "avatar": "https://avatars.githubusercontent.com/u/10487845?s=40&v=4"
+        },
+        {
+          "name": "@EpLiar",
+          "avatar": "https://avatars.githubusercontent.com/u/23559565?s=40&v=4"
+        },
+        {
+          "name": "@rootmelo92118",
+          "avatar": "https://avatars.githubusercontent.com/u/32770959?s=40&v=4"
+        },
+        {
+          "name": "@Robot-DaneelOlivaw",
+          "avatar": "https://avatars.githubusercontent.com/u/19835896?s=40&v=4"
+        },
+        {
+          "name": "@kslr",
+          "avatar": "https://avatars.githubusercontent.com/u/5516323?s=40&v=4"
+        }
+      ],
+      "starsToday": "4"
+    },
+    {
+      "author": "Jrohy",
+      "repo": "trojan",
+      "description": "trojan多用户管理部署程序, 支持web页面管理",
+      "language": "Go",
+      "url": "https://github.com/Jrohy/trojan",
+      "stars": "4,844",
+      "forked": "1,437",
+      "builtBy": [
+        {
+          "name": "@Jrohy",
+          "avatar": "https://avatars.githubusercontent.com/u/12463263?s=40&v=4"
+        },
+        {
+          "name": "@RockJohnson503",
+          "avatar": "https://avatars.githubusercontent.com/u/36906673?s=40&v=4"
+        }
+      ],
+      "starsToday": "3"
+    },
+    {
+      "author": "fyne-io",
+      "repo": "fyne",
+      "description": "Cross platform GUI toolkit in Go inspired by Material Design",
+      "language": "Go",
+      "url": "https://github.com/fyne-io/fyne",
+      "stars": "20,858",
+      "forked": "1,166",
+      "builtBy": [
+        {
+          "name": "@andydotxyz",
+          "avatar": "https://avatars.githubusercontent.com/u/294436?s=40&v=4"
+        },
+        {
+          "name": "@toaster",
+          "avatar": "https://avatars.githubusercontent.com/u/73959?s=40&v=4"
+        },
+        {
+          "name": "@Jacalz",
+          "avatar": "https://avatars.githubusercontent.com/u/25466657?s=40&v=4"
+        },
+        {
+          "name": "@fpabl0",
+          "avatar": "https://avatars.githubusercontent.com/u/12239342?s=40&v=4"
+        },
+        {
+          "name": "@stuartmscott",
+          "avatar": "https://avatars.githubusercontent.com/u/1117080?s=40&v=4"
+        }
+      ],
+      "starsToday": "14"
+    },
+    {
+      "author": "docker",
+      "repo": "compose",
+      "description": "Define and run multi-container applications with Docker",
+      "language": "Go",
+      "url": "https://github.com/docker/compose",
+      "stars": "30,050",
+      "forked": "4,946",
+      "builtBy": [
+        {
+          "name": "@ndeloof",
+          "avatar": "https://avatars.githubusercontent.com/u/132757?s=40&v=4"
+        },
+        {
+          "name": "@gtardif",
+          "avatar": "https://avatars.githubusercontent.com/u/437958?s=40&v=4"
+        },
+        {
+          "name": "@glours",
+          "avatar": "https://avatars.githubusercontent.com/u/705411?s=40&v=4"
+        },
+        {
+          "name": "@rumpl",
+          "avatar": "https://avatars.githubusercontent.com/u/99933?s=40&v=4"
+        },
+        {
+          "name": "@ulyssessouza",
+          "avatar": "https://avatars.githubusercontent.com/u/373485?s=40&v=4"
+        }
+      ],
+      "starsToday": "7"
+    },
+    {
+      "author": "sundowndev",
+      "repo": "phoneinfoga",
+      "description": "Information gathering framework for phone numbers",
+      "language": "Go",
+      "url": "https://github.com/sundowndev/phoneinfoga",
+      "stars": "10,203",
+      "forked": "2,947",
+      "builtBy": [
+        {
+          "name": "@sundowndev",
+          "avatar": "https://avatars.githubusercontent.com/u/16480203?s=40&v=4"
+        },
+        {
+          "name": "@renovate-bot",
+          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4"
+        },
+        {
+          "name": "@dependabot",
+          "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        },
+        {
+          "name": "@RomainMaillot",
+          "avatar": "https://avatars.githubusercontent.com/u/32742569?s=40&v=4"
+        },
+        {
+          "name": "@HudsonOnHere",
+          "avatar": "https://avatars.githubusercontent.com/u/81534044?s=40&v=4"
+        }
+      ],
+      "starsToday": "16"
+    },
+    {
+      "author": "rystaf",
+      "repo": "mlmym",
+      "description": "a familiar desktop experience for lemmy",
+      "language": "Go",
+      "url": "https://github.com/rystaf/mlmym",
+      "stars": "160",
+      "forked": "8",
+      "builtBy": [
+        {
+          "name": "@rystaf",
+          "avatar": "https://avatars.githubusercontent.com/u/2389047?s=40&v=4"
+        }
+      ],
+      "starsToday": "11"
+    },
+    {
+      "author": "go-nerds",
+      "repo": "cli-algorithms-visualizer",
+      "description": "Simple CLI-based Algorithms Visualizer",
+      "language": "Go",
+      "url": "https://github.com/go-nerds/cli-algorithms-visualizer",
+      "stars": "24",
+      "forked": "4",
+      "builtBy": [
+        {
+          "name": "@abdullah-alaadine",
+          "avatar": "https://avatars.githubusercontent.com/u/125296663?s=40&v=4"
+        },
+        {
+          "name": "@AAVision",
+          "avatar": "https://avatars.githubusercontent.com/u/75311052?s=40&v=4"
+        }
+      ],
+      "starsToday": "1 star today"
+    },
+    {
+      "author": "avelino",
+      "repo": "awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "Go",
+      "url": "https://github.com/avelino/awesome-go",
+      "stars": "105,219",
+      "forked": "11,102",
+      "builtBy": [
+        {
+          "name": "@mholt",
+          "avatar": "https://avatars.githubusercontent.com/u/1128849?s=40&v=4"
+        },
+        {
+          "name": "@avelino",
+          "avatar": "https://avatars.githubusercontent.com/u/31996?s=40&v=4"
+        },
+        {
+          "name": "@kirillDanshin",
+          "avatar": "https://avatars.githubusercontent.com/u/9026581?s=40&v=4"
+        },
+        {
+          "name": "@dmitshur",
+          "avatar": "https://avatars.githubusercontent.com/u/1924134?s=40&v=4"
+        },
+        {
+          "name": "@kazhuravlev",
+          "avatar": "https://avatars.githubusercontent.com/u/7666955?s=40&v=4"
+        }
+      ],
+      "starsToday": "47"
+    },
+    {
+      "author": "XrayR-project",
+      "repo": "XrayR",
+      "description": "A Xray backend framework that can easily support many panels. 一个基于Xray的后端框架，支持V2ay,Trojan,Shadowsocks协议，极易扩展，支持多面板对接",
+      "language": "Go",
+      "url": "https://github.com/XrayR-project/XrayR",
+      "stars": "1,091",
+      "forked": "434",
+      "builtBy": [
+        {
+          "name": "@pocketW",
+          "avatar": "https://avatars.githubusercontent.com/u/104479902?s=40&v=4"
+        },
+        {
+          "name": "@thank243",
+          "avatar": "https://avatars.githubusercontent.com/u/11692994?s=40&v=4"
+        },
+        {
+          "name": "@dependabot",
+          "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        },
+        {
+          "name": "@Github-Aiko",
+          "avatar": "https://avatars.githubusercontent.com/u/100770712?s=40&v=4"
+        },
+        {
+          "name": "@mengxin239",
+          "avatar": "https://avatars.githubusercontent.com/u/68427796?s=40&v=4"
+        }
+      ],
+      "starsToday": "1 star today"
+    }
+  ],
+  "java": [
+    {
+      "author": "NationalSecurityAgency",
+      "repo": "ghidra",
+      "description": "Ghidra is a software reverse engineering (SRE) framework",
+      "language": "Java",
+      "url": "https://github.com/NationalSecurityAgency/ghidra",
+      "stars": "41,220",
+      "forked": "5,012",
+      "builtBy": [
+        {
+          "name": "@ryanmkurtz",
+          "avatar": "https://avatars.githubusercontent.com/u/5378554?s=40&v=4"
+        },
+        {
+          "name": "@ghidra1",
+          "avatar": "https://avatars.githubusercontent.com/u/48333017?s=40&v=4"
+        },
+        {
+          "name": "@dragonmacher",
+          "avatar": "https://avatars.githubusercontent.com/u/48328597?s=40&v=4"
+        },
+        {
+          "name": "@nsadeveloper789",
+          "avatar": "https://avatars.githubusercontent.com/u/46821332?s=40&v=4"
+        },
+        {
+          "name": "@caheckman",
+          "avatar": "https://avatars.githubusercontent.com/u/48068198?s=40&v=4"
+        }
+      ],
+      "starsToday": "17"
+    },
+    {
+      "author": "kunal-kushwaha",
+      "repo": "DSA-Bootcamp-Java",
+      "description": "This repository consists of the code samples, assignments, and notes for the Java Data Structures & Algorithms + interview preparation bootcamp of WeMakeDevs.",
+      "language": "Java",
+      "url": "https://github.com/kunal-kushwaha/DSA-Bootcamp-Java",
+      "stars": "12,488",
+      "forked": "8,321",
+      "builtBy": [
+        {
+          "name": "@kunal-kushwaha",
+          "avatar": "https://avatars.githubusercontent.com/u/42698533?s=40&v=4"
+        },
+        {
+          "name": "@Vrukshali-26",
+          "avatar": "https://avatars.githubusercontent.com/u/65615660?s=40&v=4"
+        },
+        {
+          "name": "@avijit1999",
+          "avatar": "https://avatars.githubusercontent.com/u/46240269?s=40&v=4"
+        },
+        {
+          "name": "@darecoder",
+          "avatar": "https://avatars.githubusercontent.com/u/42637982?s=40&v=4"
+        },
+        {
+          "name": "@alokVerma749",
+          "avatar": "https://avatars.githubusercontent.com/u/87599400?s=40&v=4"
+        }
+      ],
+      "starsToday": "18"
+    },
+    {
+      "author": "GrowingGit",
+      "repo": "GitHub-Chinese-Top-Charts",
+      "description": "🇨🇳 GitHub中文排行榜，各语言分设「软件 | 资料」榜单，精准定位中文好项目。各取所需，高效学习。",
+      "language": "Java",
+      "url": "https://github.com/GrowingGit/GitHub-Chinese-Top-Charts",
+      "stars": "63,877",
+      "forked": "9,169",
+      "builtBy": [
+        {
+          "name": "@GrowingGit",
+          "avatar": "https://avatars.githubusercontent.com/u/21018904?s=40&v=4"
+        }
+      ],
+      "starsToday": "67"
+    },
+    {
+      "author": "PaperMC",
+      "repo": "Paper",
+      "description": "High performance Spigot fork that aims to fix gameplay and mechanics inconsistencies",
+      "language": "Java",
+      "url": "https://github.com/PaperMC/Paper",
+      "stars": "7,769",
+      "forked": "1,953",
+      "builtBy": [
+        {
+          "name": "@aikar",
+          "avatar": "https://avatars.githubusercontent.com/u/58008?s=40&v=4"
+        },
+        {
+          "name": "@md-5",
+          "avatar": "https://avatars.githubusercontent.com/u/1007849?s=40&v=4"
+        },
+        {
+          "name": "@zachbr",
+          "avatar": "https://avatars.githubusercontent.com/u/1254957?s=40&v=4"
+        },
+        {
+          "name": "@Machine-Maker",
+          "avatar": "https://avatars.githubusercontent.com/u/15055071?s=40&v=4"
+        },
+        {
+          "name": "@electronicboy",
+          "avatar": "https://avatars.githubusercontent.com/u/1228900?s=40&v=4"
+        }
+      ],
+      "starsToday": "1 star today"
+    },
+    {
+      "author": "elastic",
+      "repo": "logstash",
+      "description": "Logstash - transport and process your logs, events, or other data",
+      "language": "Java",
+      "url": "https://github.com/elastic/logstash",
+      "stars": "13,554",
+      "forked": "3,447",
+      "builtBy": [
+        {
+          "name": "@jordansissel",
+          "avatar": "https://avatars.githubusercontent.com/u/131818?s=40&v=4"
+        },
+        {
+          "name": "@jsvd",
+          "avatar": "https://avatars.githubusercontent.com/u/31809?s=40&v=4"
+        },
+        {
+          "name": "@original-brownbear",
+          "avatar": "https://avatars.githubusercontent.com/u/6490959?s=40&v=4"
+        },
+        {
+          "name": "@karenzone",
+          "avatar": "https://avatars.githubusercontent.com/u/35154725?s=40&v=4"
+        },
+        {
+          "name": "@colinsurprenant",
+          "avatar": "https://avatars.githubusercontent.com/u/2010?s=40&v=4"
+        }
+      ],
+      "starsToday": "0"
+    },
+    {
+      "author": "IzzelAliz",
+      "repo": "Arclight",
+      "description": "A Bukkit(1.19/1.20) server implementation on Forge using Mixin. ⚡",
+      "language": "Java",
+      "url": "https://github.com/IzzelAliz/Arclight",
+      "stars": "1,010",
+      "forked": "147",
+      "builtBy": [
+        {
+          "name": "@IzzelAliz",
+          "avatar": "https://avatars.githubusercontent.com/u/21029868?s=40&v=4"
+        },
+        {
+          "name": "@timi137137",
+          "avatar": "https://avatars.githubusercontent.com/u/36812439?s=40&v=4"
+        },
+        {
+          "name": "@yanang007",
+          "avatar": "https://avatars.githubusercontent.com/u/8695716?s=40&v=4"
+        },
+        {
+          "name": "@Dum4G",
+          "avatar": "https://avatars.githubusercontent.com/u/5430116?s=40&v=4"
+        },
+        {
+          "name": "@HotoRas",
+          "avatar": "https://avatars.githubusercontent.com/u/34373595?s=40&v=4"
+        }
+      ],
+      "starsToday": "3"
+    },
+    {
+      "author": "Grasscutters",
+      "repo": "Grasscutter",
+      "description": "A server software reimplementation for a certain anime game.",
+      "language": "Java",
+      "url": "https://github.com/Grasscutters/Grasscutter",
+      "stars": "13,608",
+      "forked": "4,231",
+      "builtBy": [
+        {
+          "name": "@KingRainbow44",
+          "avatar": "https://avatars.githubusercontent.com/u/27646710?s=40&v=4"
+        },
+        {
+          "name": "@Birdulon",
+          "avatar": "https://avatars.githubusercontent.com/u/5397662?s=40&v=4"
+        },
+        {
+          "name": "@Akka0",
+          "avatar": "https://avatars.githubusercontent.com/u/104902222?s=40&v=4"
+        },
+        {
+          "name": "@4Benj",
+          "avatar": "https://avatars.githubusercontent.com/u/5093878?s=40&v=4"
+        },
+        {
+          "name": "@Tesutarin",
+          "avatar": "https://avatars.githubusercontent.com/u/105267106?s=40&v=4"
+        }
+      ],
+      "starsToday": "7"
+    },
+    {
+      "author": "kkevsekk1",
+      "repo": "AutoX",
+      "description": "A UiAutomator on android, does not need root access(安卓平台上的JavaScript自动化工具)",
+      "language": "Java",
+      "url": "https://github.com/kkevsekk1/AutoX",
+      "stars": "3,291",
+      "forked": "872",
+      "builtBy": [
+        {
+          "name": "@kkevsekk1",
+          "avatar": "https://avatars.githubusercontent.com/u/16631944?s=40&v=4"
+        },
+        {
+          "name": "@wilinz",
+          "avatar": "https://avatars.githubusercontent.com/u/59408438?s=40&v=4"
+        },
+        {
+          "name": "@Xiao-A-666",
+          "avatar": "https://avatars.githubusercontent.com/u/131521212?s=40&v=4"
+        },
+        {
+          "name": "@gucong3000",
+          "avatar": "https://avatars.githubusercontent.com/u/1171691?s=40&v=4"
+        },
+        {
+          "name": "@aiselp",
+          "avatar": "https://avatars.githubusercontent.com/u/76829457?s=40&v=4"
+        }
+      ],
+      "starsToday": "21"
+    },
+    {
+      "author": "SuperMonster003",
+      "repo": "AutoJs6",
+      "description": "安卓平台 JavaScript 自动化工具 (Auto.js 二次开发项目)",
+      "language": "Java",
+      "url": "https://github.com/SuperMonster003/AutoJs6",
+      "stars": "825",
+      "forked": "326",
+      "builtBy": [
+        {
+          "name": "@clearw5",
+          "avatar": "https://avatars.githubusercontent.com/u/15543235?s=40&v=4"
+        },
+        {
+          "name": "@SuperMonster003",
+          "avatar": "https://avatars.githubusercontent.com/u/30370009?s=40&v=4"
+        },
+        {
+          "name": "@little-alei",
+          "avatar": "https://avatars.githubusercontent.com/u/59299759?s=40&v=4"
+        },
+        {
+          "name": "@LYS86",
+          "avatar": "https://avatars.githubusercontent.com/u/106499400?s=40&v=4"
+        },
+        {
+          "name": "@LZX284",
+          "avatar": "https://avatars.githubusercontent.com/u/132525856?s=40&v=4"
+        }
+      ],
+      "starsToday": "5"
+    },
+    {
+      "author": "wayn111",
+      "repo": "waynboot-mall",
+      "description": "这是一套全部开源的微商城项目，包含一个运营后台、H5商城前台和服务端接口。 实现了商城所需的首页展示、商品分类、商品详情、sku详情、商品搜索、购物车、结算下单、商品评论等一系列功能。 技术上基于最新得Springboot3.0、jdk17，整合了MySql、Redis、RabbitMQ、ElasticSearch等常用中间件，代码简单易维护，避免过度封装，欢迎大家点个star、关注博主。",
+      "language": "Java",
+      "url": "https://github.com/wayn111/waynboot-mall",
+      "stars": "258",
+      "forked": "75",
+      "builtBy": [
+        {
+          "name": "@wayn111",
+          "avatar": "https://avatars.githubusercontent.com/u/34181171?s=40&v=4"
+        },
+        {
+          "name": "@dependabot",
+          "avatar": "https://avatars.githubusercontent.com/in/29110?s=40&v=4"
+        },
+        {
+          "name": "@yuanrengu",
+          "avatar": "https://avatars.githubusercontent.com/u/5828006?s=40&v=4"
+        }
+      ],
+      "starsToday": "15"
+    },
+    {
+      "author": "microg",
+      "repo": "GmsCore",
+      "description": "Free implementation of Play Services",
+      "language": "Java",
+      "url": "https://github.com/microg/GmsCore",
+      "stars": "5,800",
+      "forked": "1,204",
+      "builtBy": [
+        {
+          "name": "@mar-v-in",
+          "avatar": "https://avatars.githubusercontent.com/u/994036?s=40&v=4"
+        },
+        {
+          "name": "@emlove",
+          "avatar": "https://avatars.githubusercontent.com/u/1386547?s=40&v=4"
+        },
+        {
+          "name": "@fynngodau",
+          "avatar": "https://avatars.githubusercontent.com/u/16943720?s=40&v=4"
+        },
+        {
+          "name": "@cgrigis",
+          "avatar": "https://avatars.githubusercontent.com/u/20282170?s=40&v=4"
+        },
+        {
+          "name": "@grote",
+          "avatar": "https://avatars.githubusercontent.com/u/244947?s=40&v=4"
+        }
+      ],
+      "starsToday": "2"
+    },
+    {
+      "author": "neoforged",
+      "repo": "NeoForge",
+      "description": "Neo Modding API for Minecraft, based on Forge",
+      "language": "Java",
+      "url": "https://github.com/neoforged/NeoForge",
+      "stars": "304",
+      "forked": "23",
+      "builtBy": [
+        {
+          "name": "@cpw",
+          "avatar": "https://avatars.githubusercontent.com/u/1217211?s=40&v=4"
+        },
+        {
+          "name": "@sciwhiz12",
+          "avatar": "https://avatars.githubusercontent.com/u/21304337?s=40&v=4"
+        },
+        {
+          "name": "@pupnewfster",
+          "avatar": "https://avatars.githubusercontent.com/u/1203288?s=40&v=4"
+        },
+        {
+          "name": "@marchermans",
+          "avatar": "https://avatars.githubusercontent.com/u/5585406?s=40&v=4"
+        },
+        {
+          "name": "@TheCurle",
+          "avatar": "https://avatars.githubusercontent.com/u/42079760?s=40&v=4"
+        }
+      ],
+      "starsToday": "14"
+    },
+    {
+      "author": "cabaletta",
+      "repo": "baritone",
+      "description": "google maps for block game",
+      "language": "Java",
+      "url": "https://github.com/cabaletta/baritone",
+      "stars": "5,905",
+      "forked": "1,373",
+      "builtBy": [
+        {
+          "name": "@leijurv",
+          "avatar": "https://avatars.githubusercontent.com/u/3837873?s=40&v=4"
+        },
+        {
+          "name": "@ZeroMemes",
+          "avatar": "https://avatars.githubusercontent.com/u/24485393?s=40&v=4"
+        },
+        {
+          "name": "@ZacSharp",
+          "avatar": "https://avatars.githubusercontent.com/u/68165024?s=40&v=4"
+        },
+        {
+          "name": "@LoganDark",
+          "avatar": "https://avatars.githubusercontent.com/u/4723091?s=40&v=4"
+        },
+        {
+          "name": "@oldgalileo",
+          "avatar": "https://avatars.githubusercontent.com/u/2274200?s=40&v=4"
+        }
+      ],
+      "starsToday": "6"
+    },
+    {
+      "author": "maruohon",
+      "repo": "litematica",
+      "description": "A modern client-side schematic mod for Minecraft",
+      "language": "Java",
+      "url": "https://github.com/maruohon/litematica",
+      "stars": "552",
+      "forked": "158",
+      "builtBy": [
+        {
+          "name": "@maruohon",
+          "avatar": "https://avatars.githubusercontent.com/u/2331050?s=40&v=4"
+        },
+        {
+          "name": "@ralokt",
+          "avatar": "https://avatars.githubusercontent.com/u/11175367?s=40&v=4"
+        },
+        {
+          "name": "@s-maurice",
+          "avatar": "https://avatars.githubusercontent.com/u/51819025?s=40&v=4"
+        }
+      ],
+      "starsToday": "1 star today"
+    },
+    {
+      "author": "Slimefun",
+      "repo": "Slimefun4",
+      "description": "Slimefun 4 - A unique Spigot/Paper plugin that looks and feels like a modpack. We've been giving you backpacks, jetpacks, reactors and much more since 2013.",
+      "language": "Java",
+      "url": "https://github.com/Slimefun/Slimefun4",
+      "stars": "783",
+      "forked": "479",
+      "builtBy": [
+        {
+          "name": "@TheBusyBiscuit",
+          "avatar": "https://avatars.githubusercontent.com/u/3967898?s=40&v=4"
+        },
+        {
+          "name": "@TheBusyBot",
+          "avatar": "https://avatars.githubusercontent.com/u/33297977?s=40&v=4"
+        },
+        {
+          "name": "@WalshyDev",
+          "avatar": "https://avatars.githubusercontent.com/u/8492901?s=40&v=4"
+        },
+        {
+          "name": "@renovate-bot",
+          "avatar": "https://avatars.githubusercontent.com/u/25180681?s=40&v=4"
+        },
+        {
+          "name": "@J3fftw1",
+          "avatar": "https://avatars.githubusercontent.com/u/44972470?s=40&v=4"
+        }
+      ],
+      "starsToday": "1 star today"
+    },
+    {
+      "author": "thombergs",
+      "repo": "buckpal",
+      "description": "An example approach for implementing a Clean/Hexagonal Architecture",
+      "language": "Java",
+      "url": "https://github.com/thombergs/buckpal",
+      "stars": "1,702",
+      "forked": "542",
+      "builtBy": [
+        {
+          "name": "@thombergs",
+          "avatar": "https://avatars.githubusercontent.com/u/1363578?s=40&v=4"
+        },
+        {
+          "name": "@mdeinum",
+          "avatar": "https://avatars.githubusercontent.com/u/606761?s=40&v=4"
+        },
+        {
+          "name": "@benjaminknauer",
+          "avatar": "https://avatars.githubusercontent.com/u/4982360?s=40&v=4"
+        }
+      ],
+      "starsToday": "1 star today"
+    },
+    {
+      "author": "barry-ran",
+      "repo": "QtScrcpy",
+      "description": "Android real-time display control software",
+      "language": "Java",
+      "url": "https://github.com/barry-ran/QtScrcpy",
+      "stars": "11,794",
+      "forked": "1,796",
+      "builtBy": [
+        {
+          "name": "@barry-ran",
+          "avatar": "https://avatars.githubusercontent.com/u/18702692?s=40&v=4"
+        },
+        {
+          "name": "@yxtj",
+          "avatar": "https://avatars.githubusercontent.com/u/4998802?s=40&v=4"
+        },
+        {
+          "name": "@FeyXieXzf",
+          "avatar": "https://avatars.githubusercontent.com/u/52984443?s=40&v=4"
+        },
+        {
+          "name": "@liangent",
+          "avatar": "https://avatars.githubusercontent.com/u/198991?s=40&v=4"
+        },
+        {
+          "name": "@ZXfkSIE",
+          "avatar": "https://avatars.githubusercontent.com/u/60132264?s=40&v=4"
+        }
+      ],
+      "starsToday": "10"
+    },
+    {
+      "author": "ali-bouali",
+      "repo": "spring-boot-3-jwt-security",
+      "description": "Sample project on how to implement JWT security based using Spring boot 3 and Spring security 6",
+      "language": "Java",
+      "url": "https://github.com/ali-bouali/spring-boot-3-jwt-security",
+      "stars": "845",
+      "forked": "425",
+      "builtBy": [
+        {
+          "name": "@ali-bouali",
+          "avatar": "https://avatars.githubusercontent.com/u/16446014?s=40&v=4"
+        },
+        {
+          "name": "@ali-alibou",
+          "avatar": "https://avatars.githubusercontent.com/u/78532088?s=40&v=4"
+        },
+        {
+          "name": "@rockcreation7",
+          "avatar": "https://avatars.githubusercontent.com/u/6647541?s=40&v=4"
+        }
+      ],
+      "starsToday": "4"
+    },
+    {
+      "author": "halo-dev",
+      "repo": "halo",
+      "description": "强大易用的开源建站工具。",
+      "language": "Java",
+      "url": "https://github.com/halo-dev/halo",
+      "stars": "27,967",
+      "forked": "8,761",
+      "builtBy": [
+        {
+          "name": "@ruibaby",
+          "avatar": "https://avatars.githubusercontent.com/u/21301288?s=40&v=4"
+        },
+        {
+          "name": "@JohnNiang",
+          "avatar": "https://avatars.githubusercontent.com/u/16865714?s=40&v=4"
+        },
+        {
+          "name": "@guqing",
+          "avatar": "https://avatars.githubusercontent.com/u/38999863?s=40&v=4"
+        },
+        {
+          "name": "@dependabot-preview",
+          "avatar": "https://avatars.githubusercontent.com/in/2141?s=40&v=4"
+        },
+        {
+          "name": "@LIlGG",
+          "avatar": "https://avatars.githubusercontent.com/u/31335418?s=40&v=4"
+        }
+      ],
+      "starsToday": "15"
+    },
+    {
+      "author": "doocs",
+      "repo": "leetcode",
+      "description": "😏 LeetCode solutions in any programming language | 多种编程语言实现 LeetCode、《剑指 Offer（第 2 版）》、《程序员面试金典（第 6 版）》题解",
+      "language": "Java",
+      "url": "https://github.com/doocs/leetcode",
+      "stars": "22,661",
+      "forked": "4,093",
+      "builtBy": [
+        {
+          "name": "@yanglbme",
+          "avatar": "https://avatars.githubusercontent.com/u/21008209?s=40&v=4"
+        },
+        {
+          "name": "@YangFong",
+          "avatar": "https://avatars.githubusercontent.com/u/70502828?s=40&v=4"
+        },
+        {
+          "name": "@zhaocchen",
+          "avatar": "https://avatars.githubusercontent.com/u/22462923?s=40&v=4"
+        },
+        {
+          "name": "@github-actions",
+          "avatar": "https://avatars.githubusercontent.com/in/15368?s=40&v=4"
+        },
+        {
+          "name": "@maolonglong",
+          "avatar": "https://avatars.githubusercontent.com/u/50797868?s=40&v=4"
+        }
+      ],
+      "starsToday": "12"
+    },
+    {
+      "author": "limboemu",
+      "repo": "limbo",
+      "description": "Limbo is a QEMU-based emulator for Android. It currently supports x86, ARM, PowerPC, and Sparc emulation for Intel x86 and ARM android devices. See wiki https://virtualmachinery.weebly.com for APK download and Instructions.",
+      "language": "Java",
+      "url": "https://github.com/limboemu/limbo",
+      "stars": "2,037",
+      "forked": "404",
+      "builtBy": [
+        {
+          "name": "@Dakota628",
+          "avatar": "https://avatars.githubusercontent.com/u/1666312?s=40&v=4"
+        },
+        {
+          "name": "@limboemu",
+          "avatar": "https://avatars.githubusercontent.com/u/17214991?s=40&v=4"
+        }
+      ],
+      "starsToday": "3"
+    },
+    {
+      "author": "Creators-of-Create",
+      "repo": "Create",
+      "description": "[Forge Mod] Building Tools and Aesthetic Technology",
+      "language": "Java",
+      "url": "https://github.com/Creators-of-Create/Create",
+      "stars": "2,122",
+      "forked": "728",
+      "builtBy": [
+        {
+          "name": "@simibubi",
+          "avatar": "https://avatars.githubusercontent.com/u/31564874?s=40&v=4"
+        },
+        {
+          "name": "@Jozufozu",
+          "avatar": "https://avatars.githubusercontent.com/u/21962423?s=40&v=4"
+        },
+        {
+          "name": "@LordGrimmauld",
+          "avatar": "https://avatars.githubusercontent.com/u/49513131?s=40&v=4"
+        },
+        {
+          "name": "@PepperCode1",
+          "avatar": "https://avatars.githubusercontent.com/u/44146161?s=40&v=4"
+        },
+        {
+          "name": "@Zelophed",
+          "avatar": "https://avatars.githubusercontent.com/u/25709445?s=40&v=4"
+        }
+      ],
+      "starsToday": "2"
+    },
+    {
+      "author": "casdoor",
+      "repo": "casdoor-java-sdk",
+      "description": "Java client SDK for Casdoor",
+      "language": "Java",
+      "url": "https://github.com/casdoor/casdoor-java-sdk",
+      "stars": "12",
+      "forked": "31",
+      "builtBy": [
+        {
+          "name": "@seriouszyx",
+          "avatar": "https://avatars.githubusercontent.com/u/33992371?s=40&v=4"
+        },
+        {
+          "name": "@hsluoyz",
+          "avatar": "https://avatars.githubusercontent.com/u/3787410?s=40&v=4"
+        },
+        {
+          "name": "@towerhe",
+          "avatar": "https://avatars.githubusercontent.com/u/67080?s=40&v=4"
+        },
+        {
+          "name": "@jakiuncle",
+          "avatar": "https://avatars.githubusercontent.com/u/88994283?s=40&v=4"
+        },
+        {
+          "name": "@caoshengdong",
+          "avatar": "https://avatars.githubusercontent.com/u/11403203?s=40&v=4"
+        }
+      ],
+      "starsToday": "1 star today"
+    },
+    {
+      "author": "FongMi",
+      "repo": "TV",
+      "description": "",
+      "language": "Java",
+      "url": "https://github.com/FongMi/TV",
+      "stars": "1,553",
+      "forked": "830",
+      "builtBy": [
+        {
+          "name": "@FongMi",
+          "avatar": "https://avatars.githubusercontent.com/u/3471963?s=40&v=4"
+        },
+        {
+          "name": "@LyOuYang",
+          "avatar": "https://avatars.githubusercontent.com/u/38170279?s=40&v=4"
+        },
+        {
+          "name": "@kensonlogin55",
+          "avatar": "https://avatars.githubusercontent.com/u/103083660?s=40&v=4"
+        },
+        {
+          "name": "@Tangsan99999",
+          "avatar": "https://avatars.githubusercontent.com/u/89683694?s=40&v=4"
+        }
+      ],
+      "starsToday": "8"
+    }
+  ]
+}
